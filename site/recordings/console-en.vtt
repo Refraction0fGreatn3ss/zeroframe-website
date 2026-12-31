@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.500
+ZeroFrame groups ten alerts into one possible case of data leaving the network.
+
+00:00:04.500 --> 00:00:07.950
+The timeline links unusual internal activity to a burst of DNS requests.
+
+00:00:07.950 --> 00:00:11.200
+The site map traces connections from the flagged PC to other systems.
+
+00:00:11.200 --> 00:00:13.200
+The analyst opens the incident to check the evidence.
+
+00:00:13.200 --> 00:00:19.200
+The incident brings the device, timeline and related activity together.
+
+00:00:19.200 --> 00:00:25.100
+The alert list shows individual findings. Each row records the source and destination.
+
+00:00:25.100 --> 00:00:29.500
+The analyst rotates the graph to find devices with a shared connection.
+
+00:00:29.500 --> 00:00:33.600
+A shared connection is a lead. It does not establish intent.
+
+00:00:33.600 --> 00:00:37.700
+HIVE MIND links a refused request, contact between two PCs and a later success.
+
+00:00:37.700 --> 00:00:40.250
+The analyst checks the sequence before drawing a conclusion.
+
+00:00:40.250 --> 00:00:44.600
+Survival Engine shows which services support finance, email and other business functions.
+
+00:00:44.600 --> 00:00:47.600
+The analyst reviews earlier isolation decisions before acting.
+
+00:00:47.600 --> 00:00:51.250
+Reality Lab compares isolation at different times with taking no action.
+
+00:00:51.250 --> 00:00:56.050
+The model predicts that earlier isolation could stop these connections. Sensor coverage limits the prediction.
+
+00:00:56.050 --> 00:01:02.200
+ECHO traces four reports about one domain back to two separate origins.
+
+00:01:02.200 --> 00:01:05.800
+The overview shows traffic and open alerts across the simulated office.
+
+00:01:05.800 --> 00:01:09.900
+Compare alert severity with changes in traffic over time.
+
+00:01:09.900 --> 00:01:13.300
+On a different PC, the network team reported that isolation succeeded.
+
+00:01:13.300 --> 00:01:16.300
+Aftermath found traffic a minute later. The observation contradicts the reported result.
+
+00:01:16.300 --> 00:01:18.740
+The response timeline shows when each check ran and what it found.

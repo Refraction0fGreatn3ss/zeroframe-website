@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /console/
+Disallow: /training/
+Disallow: /pilot/request
+Sitemap: https://zeroframe-ndr.pranav-pangi-3332.chatgpt.site/sitemap.xml

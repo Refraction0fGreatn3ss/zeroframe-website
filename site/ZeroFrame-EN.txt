@@ -1,0 +1,39 @@
+﻿ZeroFrame evaluation worksheet
+
+Keep this file inside your organisation. Omit private addresses, credentials and traffic samples.
+
+What question must this evaluation answer?
+
+Which edition fits your network?
+
+Which sites and links are in scope?
+
+Where can you obtain a copy of the traffic?
+
+What is the expected peak traffic at each point?
+
+How many days of history will the team need?
+
+Who can approve a response?
+
+Which scheduled activity could explain a repeating alert?
+
+Which record will demonstrate the finding?
+
+How will you check capture coverage?
+
+Who will receive each alert?
+
+Which device and destination should you follow?
+
+Which records belong in the handover?
+
+Which question could your existing endpoint or log tools answer on their own?
+
+Which connections were missing at peak load?
+
+How many repeat alerts did the analyst review? How long did it take to identify affected devices with each tool?
+
+What will mirroring, storage, log forwarding and ongoing tuning cost?
+
+What outcome justifies deployment?

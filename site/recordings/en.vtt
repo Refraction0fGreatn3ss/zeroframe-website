@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.900
+The alerts list shows repeated connections from one workstation.
+
+00:00:06.000 --> 00:00:11.900
+Alert 8402679 shows a connection about every 301 seconds for 18 hours.
+
+00:00:12.000 --> 00:00:17.900
+In this separate example, the administrator can review decisions. Execution is off.
+
+00:00:18.000 --> 00:00:23.950
+The evidence view shows the record reference and the integrity checks.

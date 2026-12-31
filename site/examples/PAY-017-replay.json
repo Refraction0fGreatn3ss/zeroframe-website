@@ -1,0 +1,45 @@
+{
+  "source": "ZeroFrame InsiderTrace / synthetic replay / selected output fields",
+  "version": "3.2.0",
+  "build": "fc6106195",
+  "generated_utc": "2026-12-21T18:03:15+00:00",
+  "case": "PAY-017",
+  "input": {
+    "workstation": "PC-17",
+    "destinations": 48,
+    "baseline_counts": [
+      5,
+      6,
+      7,
+      8,
+      4,
+      5,
+      6,
+      7,
+      8,
+      4,
+      5,
+      6,
+      7,
+      8,
+      4,
+      5,
+      6,
+      7,
+      8,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "result": {
+    "peer_group_key": "Payroll",
+    "peer_group_size": 24,
+    "data_quality": "QUALIFIED",
+    "is_confirmed_threat": false,
+    "peer_group_caveats": []
+  },
+  "deviation_count": 1
+}

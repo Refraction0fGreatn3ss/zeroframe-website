@@ -1,0 +1,13 @@
+# Publish only the generated public site and repository notes.
+/*
+!/.gitignore
+!/README.md
+!/site/
+**/.*
+**/node_modules/
+*.db
+*.sqlite*
+*.map
+*.pem
+*.key
+!/.gitignore
