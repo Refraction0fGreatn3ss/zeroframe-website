@@ -1,5 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+ <url><loc>https://zeroframe.network/ghostwire</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/ghostwire"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/ghostwire"/></url>
+ <url><loc>https://zeroframe.network/ar/ghostwire</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/ghostwire"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/ghostwire"/></url>
+ <url><loc>https://zeroframe.network/echo</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/echo"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/echo"/></url>
+ <url><loc>https://zeroframe.network/ar/echo</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/echo"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/echo"/></url>
+ <url><loc>https://zeroframe.network/hive-mind</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/hive-mind"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/hive-mind"/></url>
+ <url><loc>https://zeroframe.network/ar/hive-mind</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/hive-mind"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/hive-mind"/></url>
+ <url><loc>https://zeroframe.network/paradox</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/paradox"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/paradox"/></url>
+ <url><loc>https://zeroframe.network/ar/paradox</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/paradox"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/paradox"/></url>
  <url><loc>https://zeroframe.network/investors</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/investors"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/investors"/></url>
