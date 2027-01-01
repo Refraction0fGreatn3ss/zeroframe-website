@@ -28,11 +28,11 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/epilogue-latin-wght-normal.woff2">
 <script src="/settings.js" integrity="sha384-nB58PzvVWoyYDieSUsvpfHs0nd7G/olhA+0jTvXbP4i6TdF90vu0r4TX7pZvwmiL"></script>
 <script defer src="/cinema/beyond/cuts.js" integrity="sha384-HLjd4NfawGFsblERfRAxpO67Di3XkkLiK7J4OIEO5aLv/rzw23Sxcbgggu5xjzW6"></script>
-  <script type="module" crossorigin src="/assets/index-D54sSi7h.js" integrity="sha384-1u01/I0EuPIYGWzt2plqg0W1TM+CpId+racIlcVqAcQWAGtZ1cm/rqMjKVCsTK0Z"></script>
+  <script type="module" crossorigin src="/assets/index-D1ceyVeQ.js" integrity="sha384-fkw1/TgmZr8hgsDVYxdYYKtpwN+ZEBEvD8EuhrY291DsPrLkrFvpsLfyfkdNL8If"></script>
   <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js" integrity="sha384-kTTLIDMEs7Jcl+wVfdJSjQT4MON1S57I3iYVX8EhQtsRbpJR4AmRh2/NSsecP7DK">
   <link rel="modulepreload" crossorigin href="/assets/common-E34nj6I_.js" integrity="sha384-CdKyimUVBSF226Hmnjud2JwJfM0sKHATmpTe8O7g3jI5i8r6GqF2q0y2ND7pH2Fu">
   <link rel="modulepreload" crossorigin href="/assets/gsap-BmURElnN.js" integrity="sha384-hm+T2cuaRIVNol+BapHO4TJdA6Ekj6E6SrM1gUKHIOp7r2Vq5+3WLvS3eBOVkvUW">
-  <link rel="stylesheet" crossorigin href="/assets/index-03EJ_-64.css" integrity="sha384-xC1kPHAKrOepi3bSlKjoHMaUVByehCG8vQ3xKSOw9suQf54VKi9AtXXejRqAo5to">
+  <link rel="stylesheet" crossorigin href="/assets/index-Bw8MmzzX.css" integrity="sha384-/bNSOAM8M7BpSduzJRfc6+BNapDnqZ98q+8I8H2JhTDFZ07ivCN/OmGYe/c6cDnD">
 </head>
 <body><div id="app"><a class="skip" href="#main">Skip to content</a>
     <header class="top" id="top"><a href="/" class="brand" ><img alt="" width="42" height="27" src="/brand/mark-nav.png"><img width="147" height="16" alt="ZeroFrame" src="/brand/name-nav.png"></a>
@@ -122,7 +122,7 @@
       </details><div class="core-other">Separate examples</div><details id="ghostwire" name="family-0" data-example="A receiver acknowledges 10 MB of TCP data. The sensor recorded 6 MB. Those acknowledgements account for 4 MB the sensor missed." data-core-film="ghostwire">
         <summary><bdi>GHOSTWIRE</bdi><span>How much traffic did the sensor miss?</span><svg aria-hidden="true" class="ic i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
         <div class="core-answer">
-         <p>GHOSTWIRE compares the byte ranges it saw with what the receiver acknowledged. It accounts for repeated data and flags one-way visibility. A gap changes how you interpret the alert and keeps incomplete periods out of the baseline.</p>
+         <p>GHOSTWIRE compares the data confirmed by the receiver with the bytes visible to the sensor. It accounts for duplicates, flags one-way visibility and keeps incomplete periods out of the baseline.</p>
          <p>Even with encrypted TCP, the sensor can read acknowledgements. It gives no byte estimate for QUIC, UDP or IPsec. A gap alone cannot establish intent.</p>
          <div class="core-related">
           
@@ -130,7 +130,7 @@
           
          </div>
         </div>
-      </details><details id="hive-mind" name="family-0" data-example="A request to read a report was refused. Another PC then contacted the first and a different account reached the same report." data-core-film="hive">
+      </details><details id="hive-mind" name="family-0" data-example="A request to open the monthly payroll report was refused. A second PC then contacted the first and another account reached the same report." data-core-film="hive">
         <summary><bdi>HIVE MIND</bdi><span>Did another account pick up the same task?</span><svg aria-hidden="true" class="ic i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
         <div class="core-answer">
          <p>HIVE MIND follows the restricted task across devices, identities and agents. It looks for independent links back to the task. Analysts can check a handover against imported approvals and application records.</p>
@@ -178,7 +178,7 @@
           
          </div>
         </div>
-      </details><div class="core-other">Separate examples</div><details id="echo" name="family-1" data-example="Five tools flagged one domain. Four copied the same feed and the fifth repeated ZeroFrame’s original alert." data-core-film="echo">
+      </details><div class="core-other">Separate examples</div><details id="echo" name="family-1" data-example="One tool flagged a domain. Four reports repeated that first observation. How much independent evidence remains?" data-core-film="echo">
         <summary><bdi>ECHO</bdi><span>Are five reports really five sources?</span><svg aria-hidden="true" class="ic i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
         <div class="core-answer">
          <p>ECHO traces a finding to its first observation and identifies reports that copied it. An origin mark can reveal a ZeroFrame report returning through another tool. Remove a source in a simulation to see which conclusions still hold.</p>
@@ -189,7 +189,7 @@
           <a href="/demo?film=echo#product-film" class="" ><svg aria-hidden="true" class="ic i-play" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> Watch the suspected leak case</a>
          </div>
         </div>
-      </details><details id="truth-boundary" name="family-1" data-example="A note says a file left the network. The linked record shows a connection, with no evidence identifying the file." data-core-film="case-truth-boundary">
+      </details><details id="truth-boundary" name="family-1" data-example="A sensor record confirms that PC-17 connected to a server. If that reference is missing, the connection becomes unknown. Neither case identifies a file." data-core-film="case-truth-boundary">
         <summary><bdi>Truth Boundary</bdi><span>What earns the label “observed”?</span><svg aria-hidden="true" class="ic i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
         <div class="core-answer">
          <p>Truth Boundary checks the supporting sensor record or signed evidence pack before accepting an observation. It checks that the reference matches the claim and belongs to the right customer. A simulated outcome remains a prediction.</p>
@@ -200,7 +200,7 @@
           
          </div>
         </div>
-      </details><details id="paradox" name="family-1" data-example="The team learns that an address belonged to a shared server. Earlier reviews had attributed it to a single workstation." data-core-film="paradox">
+      </details><details id="paradox" name="family-1" data-example="A shared server was mistaken for a single workstation. The incident report assigned the activity to one employee. Should that conclusion stand?" data-core-film="paradox">
         <summary><bdi>PARADOX</bdi><span>What changes when an assumption was wrong?</span><svg aria-hidden="true" class="ic i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
         <div class="core-answer">
          <p>PARADOX traces the assumption to alerts, reports and decisions that depended on it. It separates conclusions that still have independent support from those the team should reopen. A dated correction preserves the original history.</p>
@@ -237,7 +237,7 @@
           <a href="/demo?film=survival-engine#product-film" class="" ><svg aria-hidden="true" class="ic i-play" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> Watch the suspected leak case</a>
          </div>
         </div>
-      </details><div class="core-other">Separate examples</div><details id="reality-lab" name="family-2" data-example="Replay the same incident with no change, isolation at 10:00 or a narrower restriction two hours earlier." data-core-film="lab">
+      </details><div class="core-other">Separate examples</div><details id="reality-lab" name="family-2" data-example="A server carries payroll and a second service. In this simulation, full isolation cuts both routes. Restricting the second service keeps the observed payroll route open." data-core-film="lab">
         <summary><bdi>Parallel Reality Lab</bdi><span>Would acting earlier have helped?</span><svg aria-hidden="true" class="ic i-plus" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
         <div class="core-answer">
          <p>The lab builds a snapshot from recorded devices, services and connections. Compare which observed connections each choice could have prevented, which services it could interrupt and which assumptions change the result. The live network stays untouched.</p>
