@@ -3,4 +3,4 @@ Allow: /
 Disallow: /console/
 Disallow: /training/
 Disallow: /pilot/request
-Sitemap: https://zeroframe-ndr.pranav-pangi-3332.chatgpt.site/sitemap.xml
+Sitemap: https://zeroframe.network/sitemap.xml

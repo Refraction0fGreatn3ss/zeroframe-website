@@ -11,3 +11,11 @@
 *.pem
 *.key
 !/.gitignore
+
+# Public HTTP routing only. The application runs in a private service.
+!/wrangler.jsonc
+!/edge/
+/edge/*
+!/edge/worker.mjs
+!/edge/policy.mjs
+!/edge/site-pages.mjs
