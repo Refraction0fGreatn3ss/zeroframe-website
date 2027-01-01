@@ -187,9 +187,11 @@
     for(const [i,{b}] of tabs.entries())$('img',b).src=file(items[i])+'.webp'
   }
   function palette(){
+    const completed=reset
     pictures()
     if(index)select(index,active,autonext,vid.currentTime||pending,false)
     else words()
+    if(completed){reset=true;state()}
   }
   vid.onloadedmetadata=()=>{if(pending>0){vid.currentTime=Math.min(pending,5.94);pending=0}}
   vid.onseeked=()=>{if(vid.readyState>=2)vid.classList.add('show');progress()}
