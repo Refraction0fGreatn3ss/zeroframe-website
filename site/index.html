@@ -14,9 +14,9 @@
 <style id="zf-navigation">@view-transition{navigation:auto}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ZeroFrame — On-premises network detection and response</title>
- <meta name="description" content="ZeroFrame analyses a copy of network traffic on your own Linux server. It flags unusual activity and shows which services a block could disrupt.">
+ <meta name="description" content="ZeroFrame analyses network traffic on your own Linux server. It spots unusual connections and shows which services a block could disrupt.">
  <meta property="og:title" content="ZeroFrame — On-premises network detection and response">
- <meta property="og:description" content="ZeroFrame analyses a copy of network traffic on your own Linux server. It flags unusual activity and shows which services a block could disrupt.">
+ <meta property="og:description" content="ZeroFrame analyses network traffic on your own Linux server. It spots unusual connections and shows which services a block could disrupt.">
  <meta property="og:type" content="website">
  <link rel="alternate" hreflang="en" href="https://zeroframe.network/">
  <link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/">
@@ -28,11 +28,11 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/epilogue-latin-wght-normal.woff2">
 <script src="/settings.js" integrity="sha384-nB58PzvVWoyYDieSUsvpfHs0nd7G/olhA+0jTvXbP4i6TdF90vu0r4TX7pZvwmiL"></script>
 <script defer src="/cinema/beyond/cuts.js" integrity="sha384-HLjd4NfawGFsblERfRAxpO67Di3XkkLiK7J4OIEO5aLv/rzw23Sxcbgggu5xjzW6"></script>
-  <script type="module" crossorigin src="/assets/index-3kVyDVa0.js" integrity="sha384-tS8uK9qMga1VQzO59k1CjgEfLS4+QwIFExJbD71//7b6hjnalkmFP8CyJERqgudZ"></script>
+  <script type="module" crossorigin src="/assets/index-CnzQ1l3V.js" integrity="sha384-zOlauE1Qi+PbOEETW59xhAgejEbhUlwnUkddIwYmGHFAy9gBH7bSeDowzb/iyBCr"></script>
   <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js" integrity="sha384-kTTLIDMEs7Jcl+wVfdJSjQT4MON1S57I3iYVX8EhQtsRbpJR4AmRh2/NSsecP7DK">
   <link rel="modulepreload" crossorigin href="/assets/common-E34nj6I_.js" integrity="sha384-CdKyimUVBSF226Hmnjud2JwJfM0sKHATmpTe8O7g3jI5i8r6GqF2q0y2ND7pH2Fu">
   <link rel="modulepreload" crossorigin href="/assets/gsap-BmURElnN.js" integrity="sha384-hm+T2cuaRIVNol+BapHO4TJdA6Ekj6E6SrM1gUKHIOp7r2Vq5+3WLvS3eBOVkvUW">
-  <link rel="stylesheet" crossorigin href="/assets/index-B7kk-uJt.css" integrity="sha384-MvLAZlCOLL4kO2KCr5eJILtNFsqduLeBfl8n099E54Jy1VkuxJrP8krJkdBxbSWc">
+  <link rel="stylesheet" crossorigin href="/assets/index-DOTm2s5Y.css" integrity="sha384-mtVjZaKNOTm2KRrhTjuh40kmbdflmleZLTYDI4JfSRwjuzCocEW0bXke6nTsoQ/Q">
 <link rel="stylesheet" href="/cinema/beyond/film.css" integrity="sha384-WOtclhyhppSDMTgExDc9+lhYoEt2yY9DYMwvdqIBmHxg10mafFSxBKJe0ZoJzhOl"><script defer src="/cinema/beyond/film.js" integrity="sha384-8bMGhsG+I/nuMBiavcVfyCij9bpHLuvQjxJrWNcjFNncvET7Kzsq1z0TZlFIVzI6"></script></head>
 <body><div id="app"><a class="skip" href="#main">Skip to content</a>
     <header class="top" id="top"><a href="/" class="brand" aria-current="page"><img alt="" width="42" height="27" src="/brand/mark-nav.png"><img width="147" height="16" alt="ZeroFrame" src="/brand/name-nav.png"></a>
@@ -82,24 +82,28 @@
  <div class="grain"></div>
  <span hidden class="path-label" data-mark="destination">Original traffic</span><span hidden class="path-label" data-mark="sensor">Mirrored copy</span>
  <button class="locator" data-focus data-inspect aria-label="Inspect console example" aria-haspopup="dialog" aria-expanded="false" aria-controls="inspect-pane"><i><svg aria-hidden="true" class="ic i-plus" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></i><span>Inspect console</span><span class="inspect-caption">Inspect alert</span></button>
- 
- <div class="stage-copy text-track" aria-live="polite"><article data-shot="0" data-anchor="switch" ><span class="kicker"><i></i>Network detection & response software</span><h1>Detect threats<br>on your network<span class="terminal">.</span></h1><p>ZeroFrame analyses a copy of network traffic on your own Linux server. It flags unusual activity and shows which services a block could disrupt.</p><div class="cta-row">
- <a href="/console/?lang=en&amp;case=payroll#start" class="btn instant-demo">Try the console</a>
- <a href="/demo?tour=1#pay-film" class="plain-link compare-link" ><svg aria-hidden="true" class="ic i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> Watch video <bdi>1:12</bdi></a>
- 
- 
+ <picture class="decision-frame" aria-hidden="true">
+    <source media="(max-aspect-ratio: 101/100), (max-height: 560px)" data-handset="detail-model" srcset="/img/en-dark/detail-model.webp">
+    <img width="1980" height="1290" alt="" data-photo="pay-model" sizes="43vw" loading="lazy" decoding="async"
+      srcset="/img/en-dark/640-pay-model.webp 640w, /img/en-dark/1088-pay-model.webp 1088w, /img/en-dark/pay-model.webp 1980w" src="/img/en-dark/pay-model.webp">
+  </picture>
+ <div class="stage-copy text-track" aria-live="polite"><article data-shot="0" data-anchor="switch" ><span class="kicker"><i></i>Network detection & response software</span><h1>See the threat.<br>Know what’s at risk<span class="terminal">.</span></h1><p>ZeroFrame analyses network traffic on your own Linux server. It spots unusual connections and shows which services a block could disrupt.</p><div class="cta-row">
+ <a href="/console/?lang=en&amp;case=payroll#start" class="btn instant-demo">Try ZeroFrame</a>
+ <a href="/demo?film=1#product-film" class="plain-link compare-link" ><svg aria-hidden="true" class="ic i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> Watch overview <bdi>1:19</bdi></a>
+
+
  </div><div class="demo-note">15 min · No sign-up <span aria-hidden="true">/</span> <a class="plant-link" href="#payroll">How it works</a></div></article><article data-shot="1" data-anchor="sensor" hidden><span class="kicker"><i></i>Payroll example · 09:27 UTC</span><h2>One PC reached<br>48 systems<span class="terminal">.</span></h2><p>Other payroll PCs contacted just 4 to 8 systems each. ZeroFrame flags PC-17 and shows the connections behind the alert so you can check for a scheduled update.</p><div class="cta-row">
  <button class="btn" data-goto="2">Check the impact</button>
- <a href="/demo?tour=1#pay-film" class="plain-link compare-link" ><svg aria-hidden="true" class="ic i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> Watch video <bdi>1:12</bdi></a>
- 
- 
- </div></article><article data-shot="2" data-anchor="record" hidden><span class="kicker"><i></i>Payroll example · 09:42 UTC</span><h2>Would isolation<br>stop payroll?</h2><p>ZeroFrame predicts that isolating PC-17 would cut its only known route to payroll. The analyst pauses the change and asks the service owner to check for another route.</p><div class="cta-row">
+
+
+
+ </div></article><article data-shot="2" data-anchor="record" hidden><span class="kicker"><i></i>Payroll example · 09:42 UTC</span><h2>Would isolation<br>stop payroll?</h2><p>Isolating PC-17 could cut its only known route to payroll. The analyst waits for the service owner to confirm another route.</p><div class="cta-row">
  <button class="btn" data-goto="3">Open the case</button>
- <a href="/demo?tour=1#pay-film" class="plain-link compare-link" ><svg aria-hidden="true" class="ic i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> Watch video <bdi>1:12</bdi></a>
- 
- 
+
+
+
  </div></article></div>
- 
+
  <dialog id="inspect-pane" aria-label="Follow a packet">
  <header><span class="micro">Console walkthrough · Demo data</span>
  <div class="walk-nav" role="group" aria-label="Browse details">
@@ -133,30 +137,6 @@
  <div class="focus-copy"><div class="micro"><bdi>PAY-017 · PC-17</bdi><span class="capture-demo"> · Demo data</span></div><h3>48 destinations versus 4–8</h3><p>Each of the 24 other PCs reached four to eight systems. InsiderTrace highlights <bdi>PC-17</bdi>. Check the maintenance schedule before treating the difference as a threat.</p></div></section></div>
  <details class="object-explanation"><summary>Monitor network traffic</summary><p>A switch sends selected traffic to the sensor on your Linux server. The original connections continue even if the sensor goes offline.</p></details>
  <footer><a class="btn" href="/console/?lang=en&amp;case=payroll#start">Work the payroll case</a></footer></article><article data-object="1" hidden>
- <div aria-live="polite"><section class="look" data-field="payProof" >
- <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:47%;--focus-y:57.5%;--column:47%;--crop:2.00" data-enlarge aria-label="Enlarge screenshot · Who was using PC-17?" aria-haspopup="dialog">
- <span class="focus-frame"><picture><source data-handset="detail-proof" srcset="/img/en-dark/detail-proof.webp"><img width="1980" height="1290" src="/img/en-dark/pay-proof.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/en-dark/640-pay-proof.webp 640w, /img/en-dark/1088-pay-proof.webp 1088w, /img/en-dark/pay-proof.webp 1980w" alt="Who was using PC-17?" data-photo="pay-proof"></picture>
- <span class="focus-box" aria-hidden="true" style="left:19%;top:47%;width:56%;height:21%"></span></span>
- <span class="photo-status" role="status" hidden></span>
- <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
- </div>
- <div class="focus-copy"><div class="micro"><bdi>PAY-017 · ProofTwin</bdi><span class="capture-demo"> · Demo data</span></div><h3>Who was using <bdi>PC-17</bdi>?</h3><p>ProofTwin marks the operator as unknown. The sensor recorded a device and a time. Ask for the matching sign-in record before naming a person.</p></div></section><section class="look" data-field="payFlow" hidden>
- <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:47%;--focus-y:61%;--column:47%;--crop:2.00" data-enlarge aria-label="Enlarge screenshot · 09:12 · Payroll connection" aria-haspopup="dialog">
- <span class="focus-frame"><picture><source data-handset="detail-flow" srcset="/img/en-dark/detail-flow.webp"><img width="1980" height="1290" src="/img/en-dark/pay-flow.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/en-dark/640-pay-flow.webp 640w, /img/en-dark/1088-pay-flow.webp 1088w, /img/en-dark/pay-flow.webp 1980w" alt="09:12 · Payroll connection" data-photo="pay-flow"></picture>
- <span class="focus-box" aria-hidden="true" style="left:18%;top:50%;width:58%;height:22%"></span></span>
- <span class="photo-status" role="status" hidden></span>
- <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
- </div>
- <div class="focus-copy"><div class="micro"><bdi>PAY-017 · ProofTwin</bdi><span class="capture-demo"> · Demo data</span></div><h3>09:12 · Payroll connection</h3><p>The switch sent ZeroFrame a copy of <bdi>PC-17</bdi>’s connection to payroll. That tells us when it connected. We still need a file log to know what it opened.</p></div></section><section class="look" data-field="payModel" hidden>
- <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:47%;--focus-y:55%;--column:47%;--crop:2.00" data-enlarge aria-label="Enlarge screenshot · One route becomes zero" aria-haspopup="dialog">
- <span class="focus-frame"><picture><source data-handset="detail-model" srcset="/img/en-dark/detail-model.webp"><img width="1980" height="1290" src="/img/en-dark/pay-model.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/en-dark/640-pay-model.webp 640w, /img/en-dark/1088-pay-model.webp 1088w, /img/en-dark/pay-model.webp 1980w" alt="One route becomes zero" data-photo="pay-model"></picture>
- <span class="focus-box" aria-hidden="true" style="left:19%;top:39%;width:56%;height:32%"></span></span>
- <span class="photo-status" role="status" hidden></span>
- <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
- </div>
- <div class="focus-copy"><div class="micro"><bdi>PAY-017 · ProofTwin</bdi><span class="capture-demo"> · Demo data</span></div><h3>One route becomes zero</h3><p>Simulation predicts that isolating <bdi>PC-17</bdi> would close its only known route to payroll. The network is unchanged.</p></div></section></div>
- <details class="object-explanation"><summary>Investigate an alert</summary><p>The sensor first saw PC-17 reach payroll at 09:12. By 09:27 it had reached 48 internal systems. Compare the destinations with the work scheduled for that shift.</p></details>
- <footer><a class="btn" href="/console/?lang=en&amp;case=payroll#start">Work the payroll case</a></footer></article><article data-object="2" hidden>
  <div aria-live="polite"><section class="look" data-field="payPeers" >
  <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:47%;--focus-y:55.5%;--column:47%;--crop:2.00" data-enlarge aria-label="Enlarge screenshot · 48 destinations versus 4–8" aria-haspopup="dialog">
  <span class="focus-frame"><picture><source data-handset="detail-peers" srcset="/img/en-dark/detail-peers.webp"><img width="1980" height="1290" src="/img/en-dark/pay-peers.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/en-dark/640-pay-peers.webp 640w, /img/en-dark/1088-pay-peers.webp 1088w, /img/en-dark/pay-peers.webp 1980w" alt="48 destinations versus 4–8" data-photo="pay-peers"></picture>
@@ -164,14 +144,38 @@
  <span class="photo-status" role="status" hidden></span>
  <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
  </div>
- <div class="focus-copy"><div class="micro"><bdi>PAY-017 · PC-17</bdi><span class="capture-demo"> · Demo data</span></div><h3>48 destinations versus 4–8</h3><p>Each of the 24 other PCs reached four to eight systems. InsiderTrace highlights <bdi>PC-17</bdi>. Check the maintenance schedule before treating the difference as a threat.</p></div></section><section class="look" data-field="payModel" hidden>
+ <div class="focus-copy"><div class="micro"><bdi>PAY-017 · InsiderTrace</bdi><span class="capture-demo"> · Demo data</span></div><h3>48 destinations versus 4–8</h3><p>Each of the 24 other PCs reached four to eight systems. InsiderTrace highlights <bdi>PC-17</bdi>. Check the maintenance schedule before treating the difference as a threat.</p></div></section><section class="look" data-field="payProof" hidden>
+ <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:47%;--focus-y:57.5%;--column:47%;--crop:2.00" data-enlarge aria-label="Enlarge screenshot · Who was using PC-17?" aria-haspopup="dialog">
+ <span class="focus-frame"><picture><source data-handset="detail-proof" srcset="/img/en-dark/detail-proof.webp"><img width="1980" height="1290" src="/img/en-dark/pay-proof.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/en-dark/640-pay-proof.webp 640w, /img/en-dark/1088-pay-proof.webp 1088w, /img/en-dark/pay-proof.webp 1980w" alt="Who was using PC-17?" data-photo="pay-proof"></picture>
+ <span class="focus-box" aria-hidden="true" style="left:19%;top:47%;width:56%;height:21%"></span></span>
+ <span class="photo-status" role="status" hidden></span>
+ <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
+ </div>
+ <div class="focus-copy"><div class="micro"><bdi>PAY-017 · InsiderTrace</bdi><span class="capture-demo"> · Demo data</span></div><h3>Who was using <bdi>PC-17</bdi>?</h3><p>ProofTwin marks the operator as unknown. The sensor recorded a device and a time. Ask for the matching sign-in record before naming a person.</p></div></section><section class="look" data-field="payFlow" hidden>
+ <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:47%;--focus-y:61%;--column:47%;--crop:2.00" data-enlarge aria-label="Enlarge screenshot · 09:12 · Payroll connection" aria-haspopup="dialog">
+ <span class="focus-frame"><picture><source data-handset="detail-flow" srcset="/img/en-dark/detail-flow.webp"><img width="1980" height="1290" src="/img/en-dark/pay-flow.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/en-dark/640-pay-flow.webp 640w, /img/en-dark/1088-pay-flow.webp 1088w, /img/en-dark/pay-flow.webp 1980w" alt="09:12 · Payroll connection" data-photo="pay-flow"></picture>
+ <span class="focus-box" aria-hidden="true" style="left:18%;top:50%;width:58%;height:22%"></span></span>
+ <span class="photo-status" role="status" hidden></span>
+ <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
+ </div>
+ <div class="focus-copy"><div class="micro"><bdi>PAY-017 · InsiderTrace</bdi><span class="capture-demo"> · Demo data</span></div><h3>09:12 · Payroll connection</h3><p>The switch sent ZeroFrame a copy of <bdi>PC-17</bdi>’s connection to payroll. That tells us when it connected. We still need a file log to know what it opened.</p></div></section></div>
+ <details class="object-explanation"><summary>Investigate an alert</summary><p>The sensor first saw PC-17 reach payroll at 09:12. By 09:27 it had reached 48 internal systems. Compare the destinations with the work scheduled for that shift.</p></details>
+ <footer><a class="btn" href="/console/?lang=en&amp;case=payroll#start">Work the payroll case</a></footer></article><article data-object="2" hidden>
+ <div aria-live="polite"><section class="look" data-field="payModel" >
  <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:47%;--focus-y:55%;--column:47%;--crop:2.00" data-enlarge aria-label="Enlarge screenshot · One route becomes zero" aria-haspopup="dialog">
  <span class="focus-frame"><picture><source data-handset="detail-model" srcset="/img/en-dark/detail-model.webp"><img width="1980" height="1290" src="/img/en-dark/pay-model.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/en-dark/640-pay-model.webp 640w, /img/en-dark/1088-pay-model.webp 1088w, /img/en-dark/pay-model.webp 1980w" alt="One route becomes zero" data-photo="pay-model"></picture>
  <span class="focus-box" aria-hidden="true" style="left:19%;top:39%;width:56%;height:32%"></span></span>
  <span class="photo-status" role="status" hidden></span>
  <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
  </div>
- <div class="focus-copy"><div class="micro"><bdi>PAY-017 · PC-17</bdi><span class="capture-demo"> · Demo data</span></div><h3>One route becomes zero</h3><p>Simulation predicts that isolating <bdi>PC-17</bdi> would close its only known route to payroll. The network is unchanged.</p></div></section><section class="look" data-field="payHold" hidden>
+ <div class="focus-copy"><div class="micro"><bdi>PAY-017 · PC-17</bdi><span class="capture-demo"> · Demo data</span></div><h3>One route becomes zero</h3><p>Simulation predicts that isolating <bdi>PC-17</bdi> would close its only known route to payroll. The network is unchanged.</p></div></section><section class="look" data-field="payProof" hidden>
+ <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:47%;--focus-y:57.5%;--column:47%;--crop:2.00" data-enlarge aria-label="Enlarge screenshot · Who was using PC-17?" aria-haspopup="dialog">
+ <span class="focus-frame"><picture><source data-handset="detail-proof" srcset="/img/en-dark/detail-proof.webp"><img width="1980" height="1290" src="/img/en-dark/pay-proof.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/en-dark/640-pay-proof.webp 640w, /img/en-dark/1088-pay-proof.webp 1088w, /img/en-dark/pay-proof.webp 1980w" alt="Who was using PC-17?" data-photo="pay-proof"></picture>
+ <span class="focus-box" aria-hidden="true" style="left:19%;top:47%;width:56%;height:21%"></span></span>
+ <span class="photo-status" role="status" hidden></span>
+ <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
+ </div>
+ <div class="focus-copy"><div class="micro"><bdi>PAY-017 · PC-17</bdi><span class="capture-demo"> · Demo data</span></div><h3>Who was using <bdi>PC-17</bdi>?</h3><p>ProofTwin marks the operator as unknown. The sensor recorded a device and a time. Ask for the matching sign-in record before naming a person.</p></div></section><section class="look" data-field="payHold" hidden>
  <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:47%;--focus-y:46%;--column:47%;--crop:2.00" data-enlarge aria-label="Enlarge screenshot · 09:42 · Isolation deferred" aria-haspopup="dialog">
  <span class="focus-frame"><picture><source data-handset="detail-hold" srcset="/img/en-dark/detail-hold.webp"><img width="1980" height="1290" src="/img/en-dark/pay-hold.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/en-dark/640-pay-hold.webp 640w, /img/en-dark/1088-pay-hold.webp 1088w, /img/en-dark/pay-hold.webp 1980w" alt="09:42 · Isolation deferred" data-photo="pay-hold"></picture>
  <span class="focus-box" aria-hidden="true" style="left:19%;top:37%;width:56%;height:18%"></span></span>
@@ -186,9 +190,33 @@
  <button class="scroll-prompt" data-next aria-label="Continue"><svg aria-hidden="true" class="ic i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg><span>Scroll to explore</span></button>
  <div class="av"><button data-live  class="micro"><svg aria-hidden="true" class="ic i-expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg> 3D</button><button data-sound aria-label="Atmospheric sound" aria-pressed="false"><span aria-hidden="true" class="waves"><i></i><i></i><i></i><i></i><i></i></span><span>Sound off</span></button><button class="motion circle" data-motion-toggle data-caption="Motion" aria-label="Pause motion"><svg aria-hidden="true" class="ic i-pause" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M8 5v14M16 5v14"/></svg><svg aria-hidden="true" class="ic i-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg></button></div>
  </div></div></section>
+    <nav class="mobile-actions" aria-label="Try ZeroFrame">
+      <a href="/console/?lang=en&amp;case=payroll#start">Try ZeroFrame <bdi>15 min</bdi></a>
+      <a href="/contact?interest=general#request" class="" >Request a pilot <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </nav>
+    <section id="inside" class="launch-start inside-network" aria-labelledby="inside-title">
+    <div class="risk-intro">
+      <span class="kicker"><i></i>Inside your network</span>
+      <h2 id="inside-title">What if an attacker is already inside?</h2>
+      <p>A stolen login can look routine. ZeroFrame identifies devices and shows where they connect next, even inside your network.</p>
+    </div>
+    <button type="button" class="risk-screen" data-enlarge data-field="payAlert" aria-haspopup="dialog" aria-label="Enlarge training alert">
+      <picture><source media="(max-width:700px)" data-handset="detail-alert" srcset="/img/en-dark/detail-alert.webp">
+        <img width="1980" height="1290" data-photo="pay-alert" src="/img/en-dark/pay-alert.webp" srcset="/img/en-dark/640-pay-alert.webp 640w, /img/en-dark/1088-pay-alert.webp 1088w, /img/en-dark/pay-alert.webp 1980w" sizes="(max-width:700px) 90vw, 48vw" loading="lazy" decoding="async" alt="Training alert for PC-17 showing 48 destinations against a range of 4 to 8">
+      </picture>
+      <span>Simulated alert · <bdi>PC-17</bdi> <svg aria-hidden="true" class="ic i-expand" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span>
+    </button>
+    <nav aria-label="Examples of unusual activity" class="risk-examples">
+    <a href="#payroll"><span>One PC reaches 48 systems</span> <small>Compare payroll PCs <svg aria-hidden="true" class="ic i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg></small></a>
+<a href="/identity" class="" ><span>An unknown device appears</span> <small>Trace its first connection <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></small></a>
+<a href="/identity#industrial-coverage" class="" ><span>A new PC contacts a controller</span> <small>Check factory traffic <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></small></a>
+<a href="/aftermath" class="" ><span>A connection returns after a block</span> <small>Trace the new route <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></small></a>
+    </nav>
+  </section>
     <section id="payroll" class="product-tour inner wrap" tabindex="-1" aria-labelledby="pay-title" data-sequence data-active="0">
- <div class="tour-head"><span class="kicker"><i></i>Interactive case · Simulated data</span>
- <h2 id="pay-title">How ZeroFrame works</h2></div>
+ <div class="tour-head"><span class="kicker"><i></i>How it works · Simulated case</span>
+ <h2 id="pay-title">Would you disconnect <bdi>PC-17</bdi>?</h2></div>
+ <p class="case-stakes">Payroll starts soon. This PC reached <strong>48 systems</strong>. Each of the other 24 payroll PCs reached <strong>4 to 8</strong>.</p>
  <div class="tour-switch" role="group" aria-label="Stages of the investigation">
  <button type="button" id="choose-flow" data-choice="0" aria-pressed="true" aria-controls="example-flow"><bdi dir="ltr">01</bdi> Traffic</button>
 <button type="button" id="choose-peers" data-choice="1" aria-pressed="false" aria-controls="example-peers"><bdi dir="ltr">02</bdi> Alert</button>
@@ -197,13 +225,13 @@
  </div>
  <div class="tour-stage">
  <div data-detail id="example-flow" aria-labelledby="choose-flow" >
-   <div class="tour-notes"><h3>Which devices are talking?</h3><p>Your switch sends a copy of selected traffic to ZeroFrame. At <bdi>09:12</bdi> the sensor sees <bdi>PC-17</bdi> connect to payroll. You can see both ends of the connection without installing software on that PC.</p></div>
+   <div class="tour-notes"><h3>Which devices are talking?</h3><p>At <bdi>09:12</bdi>, <bdi>PC-17</bdi> connects to payroll. ZeroFrame sees both ends through a copy of traffic from your network switch. The PC needs no extra software.</p></div>
    <button type="button" class="tour-screen" data-field="payFlow" data-enlarge aria-label="Enlarge · Connection from PC-17 to the payroll service at 09:12">
     <picture><source media="(max-width: 960px)" data-handset="detail-flow" srcset="/img/en-dark/detail-flow.webp">
     <img width="1980" height="1290" data-photo="pay-flow" alt="Connection from PC-17 to the payroll service at 09:12" loading="lazy" decoding="async" srcset="/img/en-dark/640-pay-flow.webp 640w, /img/en-dark/1088-pay-flow.webp 1088w, /img/en-dark/pay-flow.webp 1980w" sizes="(max-width: 960px) 90vw, 51vw" src="/img/en-dark/pay-flow.webp"></picture>
     <span><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button></div>
 <div data-detail id="example-peers" aria-labelledby="choose-peers" hidden>
-   <div class="tour-notes"><h3>What made this PC stand out?</h3><p>InsiderTrace compares <bdi>PC-17</bdi> with 24 payroll PCs your team selected. The others reached 4 to 8 systems each. <bdi>PC-17</bdi> reached 48. Check the destinations against scheduled maintenance before treating the alert as an incident.</p></div>
+   <div class="tour-notes"><h3>What made this PC stand out?</h3><p>Your team chooses which payroll PCs to compare. InsiderTrace flags the difference. Check the destinations against scheduled maintenance. A software update could explain the extra connections.</p></div>
    <button type="button" class="tour-screen" data-field="payPeers" data-enlarge aria-label="Enlarge · InsiderTrace comparison of PC-17 and the other payroll PCs">
     <picture><source media="(max-width: 960px)" data-handset="detail-peers" srcset="/img/en-dark/detail-peers.webp">
     <img width="1980" height="1290" data-photo="pay-peers" alt="InsiderTrace comparison of PC-17 and the other payroll PCs" loading="lazy" decoding="async" srcset="/img/en-dark/640-pay-peers.webp 640w, /img/en-dark/1088-pay-peers.webp 1088w, /img/en-dark/pay-peers.webp 1980w" sizes="(max-width: 960px) 90vw, 51vw" src="/img/en-dark/pay-peers.webp"></picture>
@@ -221,8 +249,8 @@
     <img width="1980" height="1290" data-photo="pay-model" alt="The model shows one payroll route before isolation and none after" loading="lazy" decoding="async" srcset="/img/en-dark/640-pay-model.webp 640w, /img/en-dark/1088-pay-model.webp 1088w, /img/en-dark/pay-model.webp 1980w" sizes="(max-width: 960px) 90vw, 51vw" src="/img/en-dark/pay-model.webp"></picture>
     <span><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button></div>
  <div class="brief-actions">
- <a class="btn" href="/console/?lang=en&amp;case=payroll#start">Try the investigation <svg aria-hidden="true" class="ic i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
- <a href="/demo?tour=1#pay-film" class="z-text" >Watch PC-17 · 1:12</a></div>
+ <a class="btn" href="/console/?lang=en&amp;case=payroll#start">Try ZeroFrame · 15 min <svg aria-hidden="true" class="ic i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+ <a href="/contact?interest=general#request" class="z-text" >Request a pilot <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
  </div>
  <details class="tour-evidence">
  <summary>View comparison data and case history <bdi>PAY-017</bdi><svg aria-hidden="true" class="ic i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg></summary>
@@ -248,18 +276,85 @@
  <nav class="pay-steps" aria-label="Explore the payroll investigation">
  <a href="/insidertrace" class="" ><bdi>09:27</bdi><span>Compare 24 payroll PCs</span></a> <a href="/prooftwin" class="" ><bdi>09:27</bdi><span>Separate facts from guesses</span></a> <a href="/parallel-reality-lab" class="" ><bdi>09:42</bdi><span>Simulate isolation</span></a> <a href="/incident-review" class="" ><bdi>PAY-017</bdi><span>Why the analyst waited</span></a>
  </nav></div></details></section>
+    <section id="why-zeroframe" class="launch-start reasons" aria-labelledby="why-title">
+    <div>
+      <span class="kicker"><i></i>Why ZeroFrame?</span>
+      <h2 id="why-title">Decisions you can explain.</h2>
+      <p>Predict which services could go offline. After a block, check whether the connection actually stopped.</p>
+      <a href="/capabilities#directory" class="discover-all" >Browse all 147 features by topic</a>
+    </div>
+    <div class="reason-links"><a href="/sovereignty" class="" ><h3>Keep traffic on site <svg aria-hidden="true" class="ic i-diagonal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></h3> <p>Analyse traffic on your own server, even on a network with no internet access.</p></a>
+<a href="/prooftwin" class="" ><h3>Separate facts from assumptions <svg aria-hidden="true" class="ic i-diagonal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></h3> <p>ProofTwin shows what the sensor recorded, what the analyst inferred and what still needs evidence.</p></a>
+<a href="/trust#samples" class="" ><h3>Let auditors verify the file <svg aria-hidden="true" class="ic i-diagonal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></h3> <p>A reviewer can check a signed evidence pack offline without access to your console.</p></a>
+<a href="/why-zeroframe#handover" class="" ><h3>Review one case in two languages <svg aria-hidden="true" class="ic i-diagonal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></h3> <p>An Arabic-speaking operator and an English-speaking analyst can review the same device, time and decision.</p></a></div>
+  </section>
+    <section id="case-review" class="inner wrap forecast">
+      <h2 class="response-title">Before and after a block</h2>
+      <div id="response-previews" class="core-previews">
+    <div class="core-preview-bar">
+      <span class="kicker"><i></i>Two response examples</span>
+      <button class="motion circle" data-motion-toggle data-caption="Motion" aria-label="Pause motion"><svg aria-hidden="true" class="ic i-pause" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M8 5v14M16 5v14"/></svg><svg aria-hidden="true" class="ic i-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg></button>
+    </div>
+    <div class="core-preview-pair"><a href="/survival-engine" class="core-preview" >
+      <div class="core-preview-head">
+        <h3>Could a block stop invoicing?</h3>
+        <svg aria-hidden="true" class="ic i-diagonal" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </div>
+      <div class="outcome-model" data-preview="survival-engine" data-step="0" dir="ltr" aria-hidden="true">
+        <img data-art="dark" src="/network/survival-engine-0-dark.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><img data-art="light" src="/network/survival-engine-0-light.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><canvas></canvas>
+      </div>
+      <p>In this simulation, isolating the file server stops invoicing. Blocking one suspicious service keeps invoicing running.</p>
+      <strong>Explore <bdi>Survival Engine</bdi></strong></a><a href="/aftermath" class="core-preview" >
+      <div class="core-preview-head">
+        <h3>Is the PC still connected?</h3>
+        <svg aria-hidden="true" class="ic i-diagonal" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </div>
+      <div class="outcome-model" data-preview="aftermath" data-step="0" dir="ltr" aria-hidden="true">
+        <img data-art="dark" src="/network/aftermath-0-dark.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><img data-art="light" src="/network/aftermath-0-light.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><canvas></canvas>
+      </div>
+      <p>The firewall reports success. Five minutes later, the sensor sees the PC reach the server by another route.</p>
+      <strong>Explore <bdi>Aftermath</bdi></strong></a>
+    </div>
+  </div>
+    </section>
+    <section id="sectors" class="launch-start sectors" aria-labelledby="sector-title">
+    <span class="kicker"><i></i>Industry examples</span>
+    <div class="sector-heading"><h2 id="sector-title">What would your team investigate?</h2>
+      <a href="/industries#story" class="plain-link" >More industry examples <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    <div class="sector-list"><a href="/evidence#handover" class="" ><div class="sector-view"><img alt="" width="1248" height="832" loading="lazy" decoding="async" src="/img/sector-finance-600.webp" srcset="/img/sector-finance-600.webp 600w, /img/sector-finance-1248.webp 1248w" sizes="(max-width:640px) 35vw, (max-width:1000px) 44vw, 22vw"></div>
+        <h3>Financial services</h3> <p>A branch PC reaches a new payment server. Save the evidence for the fraud team.</p> <span>Preserve evidence <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
+<a href="/why-zeroframe#plant-review" class="" ><div class="sector-view"><img alt="" width="1248" height="832" loading="lazy" decoding="async" src="/img/sector-plant-600.webp" srcset="/img/sector-plant-600.webp 600w, /img/sector-plant-1248.webp 1248w" sizes="(max-width:640px) 35vw, (max-width:1000px) 44vw, 22vw"></div>
+        <h3>Industrial operations</h3> <p>Match a connection to a work order without installing software on the controller.</p> <span>Review a plant incident <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
+<a href="/sovereignty" class="" ><div class="sector-view"><img alt="" width="1248" height="832" loading="lazy" decoding="async" src="/img/sector-government-600.webp" srcset="/img/sector-government-600.webp 600w, /img/sector-government-1248.webp 1248w" sizes="(max-width:640px) 35vw, (max-width:1000px) 44vw, 22vw"></div>
+        <h3>Government</h3> <p>Keep traffic on site. Share only the approved export for an external review.</p> <span>Review data controls <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
+<a href="/identity" class="" ><div class="sector-view"><img alt="" width="1248" height="832" loading="lazy" decoding="async" src="/img/sector-enterprise-600.webp" srcset="/img/sector-enterprise-600.webp 600w, /img/sector-enterprise-1248.webp 1248w" sizes="(max-width:640px) 35vw, (max-width:1000px) 44vw, 22vw"></div>
+        <h3>Enterprise IT</h3> <p>An unknown device reaches a file server. Trace its other connections before acting.</p> <span>Trace a device <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a></div>
+  </section>
     <section class="launch-start" id="overview">
-    <div class="brief-pair"><div><span class="kicker"><i></i>Monitoring Gulf offices and plants</span>
-    <h2>Will it work on your network?</h2>
-    <p>Start with one switch in an office or plant. Choose a question to check what the sensor can see, how much work an alert creates and which data stays on site.</p>
-    <a href="/capabilities#directory" class="discover-all" >Browse all 147 features by topic</a></div><nav class="home-questions" aria-label="Explore features">
-    <a href="/features#devices" class="" >What’s on my network?<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="/features#threats" class="" >Which activity looks unusual?<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="/features#investigate" class="" >Why did I get this alert?<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="/features#respond" class="" >What happens if I block it?<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="/features#proof" class="" >How can I prove what happened?<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-  </nav></div>
+    <div class="brief-pair"><div><span class="kicker"><i></i>Deployment and evidence</span>
+    <h2>Start with one network switch.</h2>
+    <p>Connect a spare port to a Linux server you control. Mirror the traffic for one important service and check that the sensor sees the connections you expect. Monitoring can run offline.</p>
+    <a href="/deployment" class="plain-link" >Plan your deployment <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    <div class="site-checks"><details><summary>Do I need to change how traffic flows? <svg aria-hidden="true" class="ic i-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
+      <p>Your switch sends a copy of selected traffic to the sensor. Live traffic keeps its original route. Only the connections on that copy are visible.</p><a href="/technology#visibility" class="plain-link" >Choose a monitoring point <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details>
+<details><summary>How much can the sensor see? <svg aria-hidden="true" class="ic i-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
+      <p>For encrypted connections, you can still see endpoints and timing. Identifying a user or confirming which file moved may require sign-in or server logs.</p><a href="/field-guide#coverage" class="plain-link" >Check coverage <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details>
+<details><summary>Who can approve a block? <svg aria-hidden="true" class="ic i-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
+      <p>The sensor observes a copy of traffic. An approved response uses a configured control such as a firewall. Your team decides which systems must stay protected from changes.</p><a href="/response#exercise" class="plain-link" >Review approvals <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details>
+<details><summary>Can we verify evidence offline? <svg aria-hidden="true" class="ic i-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
+      <p>Download a signed sample and check it on a separate machine. A valid signature confirms the file is unchanged. The reviewer still assesses what the evidence shows.</p><a href="/trust#samples" class="plain-link" >Verify a signed sample <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details></div></div>
     <nav id="topics" class="story-trail" aria-label="Explore by task"><a href="/technology" class="" ><div class="topic-film" role="img" aria-label="A copy of the traffic branches off to the sensor while the original signal continues."><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/observe-dark.webp 540w, /network/900/observe-dark.webp 900w, /network/observe-dark.webp 1740w" src="/network/observe-dark.webp"><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/observe-light.webp 540w, /network/900/observe-light.webp 900w, /network/observe-light.webp 1740w" src="/network/observe-light.webp"><video data-theme-film="observe" muted playsinline loop preload="none" aria-hidden="true"></video></div><span>How monitoring works <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
 <a href="/cases" class="" ><div class="topic-film" role="img" aria-label="The orange ring marks one event in a sequence of network activity."><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/investigate-dark.webp 540w, /network/900/investigate-dark.webp 900w, /network/investigate-dark.webp 1740w" src="/network/investigate-dark.webp"><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/investigate-light.webp 540w, /network/900/investigate-light.webp 900w, /network/investigate-light.webp 1740w" src="/network/investigate-light.webp"><video data-theme-film="investigate" muted playsinline loop preload="none" aria-hidden="true"></video></div><span>Explore five cases <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
 <a href="/field-guide#coverage" class="" ><div class="topic-film" role="img" aria-label="Blue and orange signal paths run around a server rack."><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/operate-dark.webp 540w, /network/900/operate-dark.webp 900w, /network/operate-dark.webp 1740w" src="/network/operate-dark.webp"><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/operate-light.webp 540w, /network/900/operate-light.webp 900w, /network/operate-light.webp 1740w" src="/network/operate-light.webp"><video data-theme-film="operate" muted playsinline loop preload="none" aria-hidden="true"></video></div><span>Where should the sensor go? <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a></nav>
   </section>
-    <section class="zf-trailer" id="teaser" aria-labelledby="trailer-title">
+    <details class="more-recordings" id="film-library">
+      <summary><svg aria-hidden="true" class="ic i-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> More films and console recordings <svg aria-hidden="true" class="ic i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg></summary>
+      <div class="library-links">
+        <a href="/demo?tour=1#pay-film" class="plain-link" >Payroll investigation <bdi>1:12</bdi><svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="#teaser" data-open-teaser class="plain-link">Isolation check <bdi>0:18</bdi><svg aria-hidden="true" class="ic i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg></a>
+        <a href="#zf-film" class="plain-link">Beyond the alert <bdi>0:48</bdi><svg aria-hidden="true" class="ic i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg></a>
+      </div>
+      <section class="zf-trailer" id="teaser" aria-labelledby="trailer-title">
   <div class="zf-trailer-copy">
     <span class="kicker"><i></i>Another case · Isolation check</span>
     <h2 id="trailer-title">Did isolation work?</h2>
@@ -287,43 +382,15 @@
   <noscript><a href="/recordings/preview-dark.mp4">ZeroFrame teaser</a></noscript>
  </div>
  </section>
-    <div id="zf-film"></div>
-    <div class="film-continue wrap"><a href="/features/core" class="plain-link" >Explore core features</a></div>
-    <section id="case-review" class="inner wrap forecast"><div id="response-previews" class="core-previews">
-    <div class="core-preview-bar">
-      <span class="kicker"><i></i>Before and after a block · Two examples</span>
-      <button class="motion circle" data-motion-toggle data-caption="Motion" aria-label="Pause motion"><svg aria-hidden="true" class="ic i-pause" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M8 5v14M16 5v14"/></svg><svg aria-hidden="true" class="ic i-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg></button>
-    </div>
-    <div class="core-preview-pair"><a href="/survival-engine" class="core-preview" >
-      <div class="core-preview-head">
-        <h3>Could a block stop invoicing?</h3>
-        <svg aria-hidden="true" class="ic i-diagonal" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg>
-      </div>
-      <div class="outcome-model" data-preview="survival-engine" data-step="0" dir="ltr" aria-hidden="true">
-        <img data-art="dark" src="/network/survival-engine-0-dark.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><img data-art="light" src="/network/survival-engine-0-light.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><canvas></canvas>
-      </div>
-      <p>A file server supports 40 PCs and invoicing. In the simulation, isolating it stops invoicing. Blocking only the suspicious service keeps invoicing running.</p>
-      <strong>Explore <bdi>Survival Engine</bdi></strong></a><a href="/aftermath" class="core-preview" >
-      <div class="core-preview-head">
-        <h3>Is the PC still connected?</h3>
-        <svg aria-hidden="true" class="ic i-diagonal" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg>
-      </div>
-      <div class="outcome-model" data-preview="aftermath" data-step="0" dir="ltr" aria-hidden="true">
-        <img data-art="dark" src="/network/aftermath-0-dark.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><img data-art="light" src="/network/aftermath-0-light.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><canvas></canvas>
-      </div>
-      <p>The firewall reports that it isolated a PC. Five minutes later, the sensor sees the PC reach the same server by another route. Follow the checks over seven days.</p>
-      <strong>Explore <bdi>Aftermath</bdi></strong></a>
-    </div>
-  </div></section>
+      <div id="zf-film"></div>
+    </details>
     <section class="launch-start close-study"><div class="brief-pair"><div>
       <span class="kicker"><i></i>Evaluate ZeroFrame</span>
-      <h2>Bring one incident to a pilot.</h2>
-      <p>Compare what your current tools recorded with what the sensor saw. Check how long it takes to explain an alert and what evidence another analyst can verify.</p>
+      <h2>Test one incident on your network.</h2>
+      <p>Choose one service and a known incident. Compare ZeroFrame with your current tools on coverage, time to explain the alert and evidence a second analyst can verify.</p>
       <div class="brief-actions"><a href="/contact?interest=general#request" class="btn" >Request a pilot<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="/company" class="plain-link" >About ZeroFrame</a></div></div>
-      <nav class="resource-list" aria-label="Evaluation resources"><a href="/why-zeroframe#plant-review" class="" >Review a factory monitoring example <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="/features" class="" >Explore features <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <nav class="resource-list" aria-label="Evaluation resources"><a href="/features/core" class="" >Explore core features <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <a href="/compare-tools" class="" >Compare EDR, SIEM and ZeroFrame <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="/trust#samples" class="" >Verify a signed sample offline <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <a href="/field-guide#review-time" class="" >Estimate alert review time <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <a href="/deployment#pilot-record" class="" >Plan a pilot on one network link <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav></div></section>
   </main><dialog id="screening" aria-label="Console recording"><div>

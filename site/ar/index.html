@@ -14,9 +14,9 @@
 <style id="zf-navigation">@view-transition{navigation:auto}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>زيرو فريم — كشف تهديدات الشبكة والاستجابة لها محليًا</title>
- <meta name="description" content="يحلّل زيرو فريم نسخة من حركة الشبكة على خادم لينكس لديك. ينبّه فريقك إلى النشاط غير المعتاد ويوضّح الخدمات التي قد تتأثّر بالحظر.">
+ <meta name="description" content="يحلّل زيرو فريم حركة الشبكة على خادم لينكس داخل مؤسستك. يرصد الاتصالات غير المعتادة ويوضّح الخدمات التي قد يعطّلها الحظر.">
  <meta property="og:title" content="زيرو فريم — كشف تهديدات الشبكة والاستجابة لها محليًا">
- <meta property="og:description" content="يحلّل زيرو فريم نسخة من حركة الشبكة على خادم لينكس لديك. ينبّه فريقك إلى النشاط غير المعتاد ويوضّح الخدمات التي قد تتأثّر بالحظر.">
+ <meta property="og:description" content="يحلّل زيرو فريم حركة الشبكة على خادم لينكس داخل مؤسستك. يرصد الاتصالات غير المعتادة ويوضّح الخدمات التي قد يعطّلها الحظر.">
  <meta property="og:type" content="website">
  <link rel="alternate" hreflang="en" href="https://zeroframe.network/">
  <link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/">
@@ -28,11 +28,11 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/epilogue-latin-wght-normal.woff2">
 <script src="/settings.js" integrity="sha384-nB58PzvVWoyYDieSUsvpfHs0nd7G/olhA+0jTvXbP4i6TdF90vu0r4TX7pZvwmiL"></script>
 <script defer src="/cinema/beyond/cuts.js" integrity="sha384-HLjd4NfawGFsblERfRAxpO67Di3XkkLiK7J4OIEO5aLv/rzw23Sxcbgggu5xjzW6"></script>
-  <script type="module" crossorigin src="/assets/index-3kVyDVa0.js" integrity="sha384-tS8uK9qMga1VQzO59k1CjgEfLS4+QwIFExJbD71//7b6hjnalkmFP8CyJERqgudZ"></script>
+  <script type="module" crossorigin src="/assets/index-CnzQ1l3V.js" integrity="sha384-zOlauE1Qi+PbOEETW59xhAgejEbhUlwnUkddIwYmGHFAy9gBH7bSeDowzb/iyBCr"></script>
   <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js" integrity="sha384-kTTLIDMEs7Jcl+wVfdJSjQT4MON1S57I3iYVX8EhQtsRbpJR4AmRh2/NSsecP7DK">
   <link rel="modulepreload" crossorigin href="/assets/common-E34nj6I_.js" integrity="sha384-CdKyimUVBSF226Hmnjud2JwJfM0sKHATmpTe8O7g3jI5i8r6GqF2q0y2ND7pH2Fu">
   <link rel="modulepreload" crossorigin href="/assets/gsap-BmURElnN.js" integrity="sha384-hm+T2cuaRIVNol+BapHO4TJdA6Ekj6E6SrM1gUKHIOp7r2Vq5+3WLvS3eBOVkvUW">
-  <link rel="stylesheet" crossorigin href="/assets/index-B7kk-uJt.css" integrity="sha384-MvLAZlCOLL4kO2KCr5eJILtNFsqduLeBfl8n099E54Jy1VkuxJrP8krJkdBxbSWc">
+  <link rel="stylesheet" crossorigin href="/assets/index-DOTm2s5Y.css" integrity="sha384-mtVjZaKNOTm2KRrhTjuh40kmbdflmleZLTYDI4JfSRwjuzCocEW0bXke6nTsoQ/Q">
 <link rel="stylesheet" href="/cinema/beyond/film.css" integrity="sha384-WOtclhyhppSDMTgExDc9+lhYoEt2yY9DYMwvdqIBmHxg10mafFSxBKJe0ZoJzhOl"><script defer src="/cinema/beyond/film.js" integrity="sha384-8bMGhsG+I/nuMBiavcVfyCij9bpHLuvQjxJrWNcjFNncvET7Kzsq1z0TZlFIVzI6"></script></head>
 <body><div id="app"><a class="skip" href="#main">انتقل إلى المحتوى</a>
     <header class="top" id="top"><a href="/ar/" class="brand" aria-current="page"><img alt="" width="42" height="27" src="/brand/mark-nav.png"><img class="arabic-mark" src="/brand/zeroframe-ar.svg" alt="زيرو فريم" width="146" height="21"></a>
@@ -82,24 +82,28 @@
  <div class="grain"></div>
  <span hidden class="path-label" data-mark="destination">الحركة الأصلية</span><span hidden class="path-label" data-mark="sensor">نسخة للمستشعر</span>
  <button class="locator" data-focus data-inspect aria-label="افحص مثال المنصة" aria-haspopup="dialog" aria-expanded="false" aria-controls="inspect-pane"><i><svg aria-hidden="true" class="ic i-plus" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></i><span>افحص المنصة</span><span class="inspect-caption">افحص التنبيه</span></button>
- 
- <div class="stage-copy text-track" aria-live="polite"><article data-shot="0" data-anchor="switch" ><span class="kicker"><i></i>برنامج كشف تهديدات الشبكة والاستجابة لها</span><h1>اكتشف التهديدات<br>داخل شبكتك<span class="terminal">.</span></h1><p>يحلّل زيرو فريم نسخة من حركة الشبكة على خادم لينكس لديك. ينبّه فريقك إلى النشاط غير المعتاد ويوضّح الخدمات التي قد تتأثّر بالحظر.</p><div class="cta-row">
- <a href="/console/?lang=ar&amp;case=payroll#start" class="btn instant-demo">جرّب المنصة</a>
- <a href="/ar/demo?tour=1#pay-film" class="plain-link compare-link" ><svg aria-hidden="true" class="ic i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> شاهد الفيديو <bdi>1:12</bdi></a>
- 
- 
+ <picture class="decision-frame" aria-hidden="true">
+    <source media="(max-aspect-ratio: 101/100), (max-height: 560px)" data-handset="detail-model" srcset="/img/ar-dark/detail-model.webp">
+    <img width="1980" height="1290" alt="" data-photo="pay-model" sizes="43vw" loading="lazy" decoding="async"
+      srcset="/img/ar-dark/640-pay-model.webp 640w, /img/ar-dark/1088-pay-model.webp 1088w, /img/ar-dark/pay-model.webp 1980w" src="/img/ar-dark/pay-model.webp">
+  </picture>
+ <div class="stage-copy text-track" aria-live="polite"><article data-shot="0" data-anchor="switch" ><span class="kicker"><i></i>برنامج كشف تهديدات الشبكة والاستجابة لها</span><h1>اكتشف التهديد.<br>واعرف ما قد يتأثّر<span class="terminal">.</span></h1><p>يحلّل زيرو فريم حركة الشبكة على خادم لينكس داخل مؤسستك. يرصد الاتصالات غير المعتادة ويوضّح الخدمات التي قد يعطّلها الحظر.</p><div class="cta-row">
+ <a href="/console/?lang=ar&amp;case=payroll#start" class="btn instant-demo">جرّب زيرو فريم</a>
+ <a href="/ar/demo?film=1#product-film" class="plain-link compare-link" ><svg aria-hidden="true" class="ic i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> شاهد العرض <bdi>1:19</bdi></a>
+
+
  </div><div class="demo-note">١٥ دقيقة بلا تسجيل <span aria-hidden="true">/</span> <a class="plant-link" href="#payroll">كيف يعمل؟</a></div></article><article data-shot="1" data-anchor="sensor" hidden><span class="kicker"><i></i>مثال الرواتب · 09:27 UTC</span><h2>حاسوب واحد اتصل<br>بـ٤٨ نظامًا<span class="terminal">.</span></h2><p>اتصل كل حاسوب آخر في قسم الرواتب بما بين ٤ و٨ أنظمة فقط. يعرض زيرو فريم الاتصالات التي أدّت إلى تنبيه PC-17 لتتحقّق من وجود تحديث مجدول.</p><div class="cta-row">
  <button class="btn" data-goto="2">راجع أثر العزل</button>
- <a href="/ar/demo?tour=1#pay-film" class="plain-link compare-link" ><svg aria-hidden="true" class="ic i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> شاهد الفيديو <bdi>1:12</bdi></a>
- 
- 
- </div></article><article data-shot="2" data-anchor="record" hidden><span class="kicker"><i></i>مثال الرواتب · 09:42 UTC</span><h2>هل يعطّل العزل<br>صرف الرواتب؟</h2><p>تتوقّع محاكاة زيرو فريم أن يفقد PC-17 مساره الوحيد المعروف إلى نظام الرواتب. يؤجّل المحلّل العزل ويطلب من مسؤول الخدمة التحقّق من وجود مسار بديل.</p><div class="cta-row">
+
+
+
+ </div></article><article data-shot="2" data-anchor="record" hidden><span class="kicker"><i></i>مثال الرواتب · 09:42 UTC</span><h2>هل يعطّل العزل<br>صرف الرواتب؟</h2><p>قد يقطع العزل مسار PC-17 الوحيد المعروف إلى نظام الرواتب. ينتظر المحلّل تأكيد مسؤول الخدمة وجود مسار بديل.</p><div class="cta-row">
  <button class="btn" data-goto="3">افتح الحالة</button>
- <a href="/ar/demo?tour=1#pay-film" class="plain-link compare-link" ><svg aria-hidden="true" class="ic i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> شاهد الفيديو <bdi>1:12</bdi></a>
- 
- 
+
+
+
  </div></article></div>
- 
+
  <dialog id="inspect-pane" aria-label="تتبّع حزمة">
  <header><span class="micro">جولة في المنصة · بيانات توضيحية</span>
  <div class="walk-nav" role="group" aria-label="تصفّح التفاصيل">
@@ -133,30 +137,6 @@
  <div class="focus-copy"><div class="micro"><bdi>PAY-017 · PC-17</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>٤٨ وجهة مقابل ٤ إلى ٨</h3><p>اتصل كلّ من الحواسيب الـ٢٤ الأخرى بأربعة إلى ثمانية أنظمة. يبرز InsiderTrace الجهاز <bdi>PC-17</bdi>. راجع جدول الصيانة قبل اعتبار الفرق تهديدًا.</p></div></section></div>
  <details class="object-explanation"><summary>راقب حركة الشبكة</summary><p>يرسل المبدّل نسخة من الحركة التي تختارها إلى المستشعر على خادم لينكس لديك. تستمرّ الاتصالات الأصلية حتى لو توقّف المستشعر.</p></details>
  <footer><a class="btn" href="/console/?lang=ar&amp;case=payroll#start">حقّق في حالة الرواتب</a></footer></article><article data-object="1" hidden>
- <div aria-live="polite"><section class="look" data-field="payProof" >
- <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:53%;--focus-y:57.5%;--column:53%;--crop:2.00" data-enlarge aria-label="كبّر لقطة الشاشة · من كان يستخدم PC-17؟" aria-haspopup="dialog">
- <span class="focus-frame"><picture><source data-handset="detail-proof" srcset="/img/ar-dark/detail-proof.webp"><img width="1980" height="1290" src="/img/ar-dark/pay-proof.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/ar-dark/640-pay-proof.webp 640w, /img/ar-dark/1088-pay-proof.webp 1088w, /img/ar-dark/pay-proof.webp 1980w" alt="من كان يستخدم PC-17؟" data-photo="pay-proof"></picture>
- <span class="focus-box" aria-hidden="true" style="left:25%;top:47%;width:56%;height:21%"></span></span>
- <span class="photo-status" role="status" hidden></span>
- <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
- </div>
- <div class="focus-copy"><div class="micro"><bdi>PAY-017 · ProofTwin</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>من كان يستخدم <bdi>PC-17</bdi>؟</h3><p>يصنّف ProofTwin هوية المستخدم كمعلومة مجهولة. سجّل المستشعر الجهاز والوقت فقط. اطلب سجلّ الدخول المطابق قبل تحديد هوية شخص.</p></div></section><section class="look" data-field="payFlow" hidden>
- <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:52%;--focus-y:62.25%;--column:52%;--crop:2.00" data-enlarge aria-label="كبّر لقطة الشاشة · 09:12 · اتصال بخدمة الرواتب" aria-haspopup="dialog">
- <span class="focus-frame"><picture><source data-handset="detail-flow" srcset="/img/ar-dark/detail-flow.webp"><img width="1980" height="1290" src="/img/ar-dark/pay-flow.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/ar-dark/640-pay-flow.webp 640w, /img/ar-dark/1088-pay-flow.webp 1088w, /img/ar-dark/pay-flow.webp 1980w" alt="09:12 · اتصال بخدمة الرواتب" data-photo="pay-flow"></picture>
- <span class="focus-box" aria-hidden="true" style="left:24%;top:51.8%;width:56%;height:20.9%"></span></span>
- <span class="photo-status" role="status" hidden></span>
- <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
- </div>
- <div class="focus-copy"><div class="micro"><bdi>PAY-017 · ProofTwin</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>09:12 · اتصال بخدمة الرواتب</h3><p>أرسل المبدّل إلى زيرو فريم نسخة من اتصال <bdi>PC-17</bdi> بخدمة الرواتب. نعرف وقت الاتصال، ونحتاج إلى سجلّ الملفات لمعرفة ما فُتح.</p></div></section><section class="look" data-field="payModel" hidden>
- <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:53%;--focus-y:55%;--column:53%;--crop:2.00" data-enlarge aria-label="كبّر لقطة الشاشة · من مسار واحد إلى صفر" aria-haspopup="dialog">
- <span class="focus-frame"><picture><source data-handset="detail-model" srcset="/img/ar-dark/detail-model.webp"><img width="1980" height="1290" src="/img/ar-dark/pay-model.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/ar-dark/640-pay-model.webp 640w, /img/ar-dark/1088-pay-model.webp 1088w, /img/ar-dark/pay-model.webp 1980w" alt="من مسار واحد إلى صفر" data-photo="pay-model"></picture>
- <span class="focus-box" aria-hidden="true" style="left:25%;top:39%;width:56%;height:32%"></span></span>
- <span class="photo-status" role="status" hidden></span>
- <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
- </div>
- <div class="focus-copy"><div class="micro"><bdi>PAY-017 · ProofTwin</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>من مسار واحد إلى صفر</h3><p>تتوقّع المحاكاة أن يفقد <bdi>PC-17</bdi> مساره الوحيد المعروف إلى خدمة الرواتب عند عزله. لم تتغيّر الشبكة.</p></div></section></div>
- <details class="object-explanation"><summary>حقّق في تنبيه</summary><p>رصد المستشعر اتصال PC-17 بنظام الرواتب عند 09:12. وبحلول 09:27 اتصل بـ٤٨ نظامًا داخليًا. قارن الوجهات بالأعمال المقرّرة خلال المناوبة.</p></details>
- <footer><a class="btn" href="/console/?lang=ar&amp;case=payroll#start">حقّق في حالة الرواتب</a></footer></article><article data-object="2" hidden>
  <div aria-live="polite"><section class="look" data-field="payPeers" >
  <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:53%;--focus-y:55.5%;--column:53%;--crop:2.00" data-enlarge aria-label="كبّر لقطة الشاشة · ٤٨ وجهة مقابل ٤ إلى ٨" aria-haspopup="dialog">
  <span class="focus-frame"><picture><source data-handset="detail-peers" srcset="/img/ar-dark/detail-peers.webp"><img width="1980" height="1290" src="/img/ar-dark/pay-peers.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/ar-dark/640-pay-peers.webp 640w, /img/ar-dark/1088-pay-peers.webp 1088w, /img/ar-dark/pay-peers.webp 1980w" alt="٤٨ وجهة مقابل ٤ إلى ٨" data-photo="pay-peers"></picture>
@@ -164,14 +144,38 @@
  <span class="photo-status" role="status" hidden></span>
  <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
  </div>
- <div class="focus-copy"><div class="micro"><bdi>PAY-017 · PC-17</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>٤٨ وجهة مقابل ٤ إلى ٨</h3><p>اتصل كلّ من الحواسيب الـ٢٤ الأخرى بأربعة إلى ثمانية أنظمة. يبرز InsiderTrace الجهاز <bdi>PC-17</bdi>. راجع جدول الصيانة قبل اعتبار الفرق تهديدًا.</p></div></section><section class="look" data-field="payModel" hidden>
+ <div class="focus-copy"><div class="micro"><bdi>PAY-017 · InsiderTrace</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>٤٨ وجهة مقابل ٤ إلى ٨</h3><p>اتصل كلّ من الحواسيب الـ٢٤ الأخرى بأربعة إلى ثمانية أنظمة. يبرز InsiderTrace الجهاز <bdi>PC-17</bdi>. راجع جدول الصيانة قبل اعتبار الفرق تهديدًا.</p></div></section><section class="look" data-field="payProof" hidden>
+ <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:53%;--focus-y:57.5%;--column:53%;--crop:2.00" data-enlarge aria-label="كبّر لقطة الشاشة · من كان يستخدم PC-17؟" aria-haspopup="dialog">
+ <span class="focus-frame"><picture><source data-handset="detail-proof" srcset="/img/ar-dark/detail-proof.webp"><img width="1980" height="1290" src="/img/ar-dark/pay-proof.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/ar-dark/640-pay-proof.webp 640w, /img/ar-dark/1088-pay-proof.webp 1088w, /img/ar-dark/pay-proof.webp 1980w" alt="من كان يستخدم PC-17؟" data-photo="pay-proof"></picture>
+ <span class="focus-box" aria-hidden="true" style="left:25%;top:47%;width:56%;height:21%"></span></span>
+ <span class="photo-status" role="status" hidden></span>
+ <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
+ </div>
+ <div class="focus-copy"><div class="micro"><bdi>PAY-017 · InsiderTrace</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>من كان يستخدم <bdi>PC-17</bdi>؟</h3><p>يصنّف ProofTwin هوية المستخدم كمعلومة مجهولة. سجّل المستشعر الجهاز والوقت فقط. اطلب سجلّ الدخول المطابق قبل تحديد هوية شخص.</p></div></section><section class="look" data-field="payFlow" hidden>
+ <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:52%;--focus-y:62.25%;--column:52%;--crop:2.00" data-enlarge aria-label="كبّر لقطة الشاشة · 09:12 · اتصال بخدمة الرواتب" aria-haspopup="dialog">
+ <span class="focus-frame"><picture><source data-handset="detail-flow" srcset="/img/ar-dark/detail-flow.webp"><img width="1980" height="1290" src="/img/ar-dark/pay-flow.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/ar-dark/640-pay-flow.webp 640w, /img/ar-dark/1088-pay-flow.webp 1088w, /img/ar-dark/pay-flow.webp 1980w" alt="09:12 · اتصال بخدمة الرواتب" data-photo="pay-flow"></picture>
+ <span class="focus-box" aria-hidden="true" style="left:24%;top:51.8%;width:56%;height:20.9%"></span></span>
+ <span class="photo-status" role="status" hidden></span>
+ <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
+ </div>
+ <div class="focus-copy"><div class="micro"><bdi>PAY-017 · InsiderTrace</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>09:12 · اتصال بخدمة الرواتب</h3><p>أرسل المبدّل إلى زيرو فريم نسخة من اتصال <bdi>PC-17</bdi> بخدمة الرواتب. نعرف وقت الاتصال، ونحتاج إلى سجلّ الملفات لمعرفة ما فُتح.</p></div></section></div>
+ <details class="object-explanation"><summary>حقّق في تنبيه</summary><p>رصد المستشعر اتصال PC-17 بنظام الرواتب عند 09:12. وبحلول 09:27 اتصل بـ٤٨ نظامًا داخليًا. قارن الوجهات بالأعمال المقرّرة خلال المناوبة.</p></details>
+ <footer><a class="btn" href="/console/?lang=ar&amp;case=payroll#start">حقّق في حالة الرواتب</a></footer></article><article data-object="2" hidden>
+ <div aria-live="polite"><section class="look" data-field="payModel" >
  <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:53%;--focus-y:55%;--column:53%;--crop:2.00" data-enlarge aria-label="كبّر لقطة الشاشة · من مسار واحد إلى صفر" aria-haspopup="dialog">
  <span class="focus-frame"><picture><source data-handset="detail-model" srcset="/img/ar-dark/detail-model.webp"><img width="1980" height="1290" src="/img/ar-dark/pay-model.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/ar-dark/640-pay-model.webp 640w, /img/ar-dark/1088-pay-model.webp 1088w, /img/ar-dark/pay-model.webp 1980w" alt="من مسار واحد إلى صفر" data-photo="pay-model"></picture>
  <span class="focus-box" aria-hidden="true" style="left:25%;top:39%;width:56%;height:32%"></span></span>
  <span class="photo-status" role="status" hidden></span>
  <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
  </div>
- <div class="focus-copy"><div class="micro"><bdi>PAY-017 · PC-17</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>من مسار واحد إلى صفر</h3><p>تتوقّع المحاكاة أن يفقد <bdi>PC-17</bdi> مساره الوحيد المعروف إلى خدمة الرواتب عند عزله. لم تتغيّر الشبكة.</p></div></section><section class="look" data-field="payHold" hidden>
+ <div class="focus-copy"><div class="micro"><bdi>PAY-017 · PC-17</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>من مسار واحد إلى صفر</h3><p>تتوقّع المحاكاة أن يفقد <bdi>PC-17</bdi> مساره الوحيد المعروف إلى خدمة الرواتب عند عزله. لم تتغيّر الشبكة.</p></div></section><section class="look" data-field="payProof" hidden>
+ <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:53%;--focus-y:57.5%;--column:53%;--crop:2.00" data-enlarge aria-label="كبّر لقطة الشاشة · من كان يستخدم PC-17؟" aria-haspopup="dialog">
+ <span class="focus-frame"><picture><source data-handset="detail-proof" srcset="/img/ar-dark/detail-proof.webp"><img width="1980" height="1290" src="/img/ar-dark/pay-proof.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/ar-dark/640-pay-proof.webp 640w, /img/ar-dark/1088-pay-proof.webp 1088w, /img/ar-dark/pay-proof.webp 1980w" alt="من كان يستخدم PC-17؟" data-photo="pay-proof"></picture>
+ <span class="focus-box" aria-hidden="true" style="left:25%;top:47%;width:56%;height:21%"></span></span>
+ <span class="photo-status" role="status" hidden></span>
+ <span class="zoom-hint" aria-hidden="true"><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button>
+ </div>
+ <div class="focus-copy"><div class="micro"><bdi>PAY-017 · PC-17</bdi><span class="capture-demo"> · بيانات توضيحية</span></div><h3>من كان يستخدم <bdi>PC-17</bdi>؟</h3><p>يصنّف ProofTwin هوية المستخدم كمعلومة مجهولة. سجّل المستشعر الجهاز والوقت فقط. اطلب سجلّ الدخول المطابق قبل تحديد هوية شخص.</p></div></section><section class="look" data-field="payHold" hidden>
  <div class="capture-detail"><button type="button" class="focus-photo" style="--focus-x:53%;--focus-y:46%;--column:53%;--crop:2.00" data-enlarge aria-label="كبّر لقطة الشاشة · 09:42 · تأجيل العزل" aria-haspopup="dialog">
  <span class="focus-frame"><picture><source data-handset="detail-hold" srcset="/img/ar-dark/detail-hold.webp"><img width="1980" height="1290" src="/img/ar-dark/pay-hold.webp" loading="lazy" sizes="(max-width:900px) 220vw, 95vw" srcset="/img/ar-dark/640-pay-hold.webp 640w, /img/ar-dark/1088-pay-hold.webp 1088w, /img/ar-dark/pay-hold.webp 1980w" alt="09:42 · تأجيل العزل" data-photo="pay-hold"></picture>
  <span class="focus-box" aria-hidden="true" style="left:25%;top:37%;width:56%;height:18%"></span></span>
@@ -186,9 +190,33 @@
  <button class="scroll-prompt" data-next aria-label="متابعة"><svg aria-hidden="true" class="ic i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg><span>مرّر للاستكشاف</span></button>
  <div class="av"><button data-live  class="micro"><svg aria-hidden="true" class="ic i-expand" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg> 3D</button><button data-sound aria-label="الصوت المحيطي" aria-pressed="false"><span aria-hidden="true" class="waves"><i></i><i></i><i></i><i></i><i></i></span><span>الصوت مغلق</span></button><button class="motion circle" data-motion-toggle data-caption="الحركة" aria-label="إيقاف الحركة"><svg aria-hidden="true" class="ic i-pause" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M8 5v14M16 5v14"/></svg><svg aria-hidden="true" class="ic i-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg></button></div>
  </div></div></section>
+    <nav class="mobile-actions" aria-label="جرّب زيرو فريم">
+      <a href="/console/?lang=ar&amp;case=payroll#start">جرّب زيرو فريم <bdi>١٥ دقيقة</bdi></a>
+      <a href="/ar/contact?interest=general#request" class="" >اطلب تقييمًا <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </nav>
+    <section id="inside" class="launch-start inside-network" aria-labelledby="inside-title">
+    <div class="risk-intro">
+      <span class="kicker"><i></i>داخل شبكتك</span>
+      <h2 id="inside-title">ماذا لو كان المهاجم داخل شبكتك بالفعل؟</h2>
+      <p>قد يبدو الدخول بحساب مسروق عاديًا. يتعرّف زيرو فريم على الأجهزة ويكشف وجهات اتصالاتها التالية داخل شبكتك.</p>
+    </div>
+    <button type="button" class="risk-screen" data-enlarge data-field="payAlert" aria-haspopup="dialog" aria-label="كبّر التنبيه التدريبي">
+      <picture><source media="(max-width:700px)" data-handset="detail-alert" srcset="/img/ar-dark/detail-alert.webp">
+        <img width="1980" height="1290" data-photo="pay-alert" src="/img/ar-dark/pay-alert.webp" srcset="/img/ar-dark/640-pay-alert.webp 640w, /img/ar-dark/1088-pay-alert.webp 1088w, /img/ar-dark/pay-alert.webp 1980w" sizes="(max-width:700px) 90vw, 48vw" loading="lazy" decoding="async" alt="تنبيه تدريبي لحاسوب PC-17 يعرض ٤٨ وجهة مقابل نطاق معتاد من ٤ إلى ٨">
+      </picture>
+      <span>تنبيه توضيحي · <bdi>PC-17</bdi> <svg aria-hidden="true" class="ic i-expand" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span>
+    </button>
+    <nav aria-label="أمثلة على النشاط غير المعتاد" class="risk-examples">
+    <a href="#payroll"><span>حاسوب واحد يتصل بـ٤٨ نظامًا</span> <small>قارن حواسيب الرواتب <svg aria-hidden="true" class="ic i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg></small></a>
+<a href="/ar/identity" class="" ><span>ظهور جهاز غير معروف</span> <small>تتبّع أول اتصال له <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></small></a>
+<a href="/ar/identity#industrial-coverage" class="" ><span>حاسوب جديد يتصل بوحدة تحكّم</span> <small>راجع شبكة المصنع <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></small></a>
+<a href="/ar/aftermath" class="" ><span>الاتصال يعود بعد الحظر</span> <small>تتبّع المسار الجديد <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></small></a>
+    </nav>
+  </section>
     <section id="payroll" class="product-tour inner wrap" tabindex="-1" aria-labelledby="pay-title" data-sequence data-active="0">
- <div class="tour-head"><span class="kicker"><i></i>حالة تفاعلية · بيانات محاكاة</span>
- <h2 id="pay-title">كيف يعمل زيرو فريم؟</h2></div>
+ <div class="tour-head"><span class="kicker"><i></i>كيف يعمل زيرو فريم؟ · محاكاة</span>
+ <h2 id="pay-title">هل تفصل الحاسوب <bdi>PC-17</bdi> عن الشبكة؟</h2></div>
+ <p class="case-stakes">اقترب موعد صرف الرواتب. اتّصل هذا الحاسوب بـ<strong>٤٨ نظامًا</strong> مقابل <strong>٤ إلى ٨</strong> لكلٍّ من الحواسيب الـ٢٤ الأخرى.</p>
  <div class="tour-switch" role="group" aria-label="مراحل التحقيق">
  <button type="button" id="choose-flow" data-choice="0" aria-pressed="true" aria-controls="example-flow"><bdi dir="ltr">01</bdi> الحركة</button>
 <button type="button" id="choose-peers" data-choice="1" aria-pressed="false" aria-controls="example-peers"><bdi dir="ltr">02</bdi> التنبيه</button>
@@ -197,13 +225,13 @@
  </div>
  <div class="tour-stage">
  <div data-detail id="example-flow" aria-labelledby="choose-flow" >
-   <div class="tour-notes"><h3>ما الأجهزة التي تتواصل؟</h3><p>يرسل مبدّل الشبكة نسخة من الحركة التي تختارها إلى زيرو فريم. عند <bdi>09:12</bdi> يرصد المستشعر اتصال <bdi>PC-17</bdi> بنظام الرواتب. ترى طرفَي الاتصال دون تثبيت برنامج على الحاسوب.</p></div>
+   <div class="tour-notes"><h3>ما الأجهزة التي تتواصل؟</h3><p>عند <bdi>09:12</bdi> يتّصل <bdi>PC-17</bdi> بنظام الرواتب. يرصد زيرو فريم طرفَي الاتصال عبر نسخة من الحركة يرسلها مبدّل الشبكة، دون تثبيت برنامج على الحاسوب.</p></div>
    <button type="button" class="tour-screen" data-field="payFlow" data-enlarge aria-label="كبّر الصورة · اتصال PC-17 بخدمة الرواتب عند 09:12">
     <picture><source media="(max-width: 960px)" data-handset="detail-flow" srcset="/img/ar-dark/detail-flow.webp">
     <img width="1980" height="1290" data-photo="pay-flow" alt="اتصال PC-17 بخدمة الرواتب عند 09:12" loading="lazy" decoding="async" srcset="/img/ar-dark/640-pay-flow.webp 640w, /img/ar-dark/1088-pay-flow.webp 1088w, /img/ar-dark/pay-flow.webp 1980w" sizes="(max-width: 960px) 90vw, 51vw" src="/img/ar-dark/pay-flow.webp"></picture>
     <span><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button></div>
 <div data-detail id="example-peers" aria-labelledby="choose-peers" hidden>
-   <div class="tour-notes"><h3>ما الذي ميّز هذا الحاسوب؟</h3><p>يقارن InsiderTrace الحاسوب <bdi>PC-17</bdi> بـ٢٤ حاسوبًا اختارها فريقك في قسم الرواتب. اتصل كلّ منها بما بين ٤ و٨ أنظمة، بينما اتصل <bdi>PC-17</bdi> بـ٤٨. قارن الوجهات بجدول الصيانة قبل اعتبار التنبيه حادثة أمنية.</p></div>
+   <div class="tour-notes"><h3>ما الذي ميّز هذا الحاسوب؟</h3><p>يختار فريقك حواسيب الرواتب التي سيُقارن بينها. يرصد InsiderTrace الفرق وينبّهك إليه. قارن الوجهات بجدول الصيانة، فقد يفسّر تحديث برمجي هذه الاتصالات الإضافية.</p></div>
    <button type="button" class="tour-screen" data-field="payPeers" data-enlarge aria-label="كبّر الصورة · مقارنة InsiderTrace بين PC-17 وبقية حواسيب الرواتب">
     <picture><source media="(max-width: 960px)" data-handset="detail-peers" srcset="/img/ar-dark/detail-peers.webp">
     <img width="1980" height="1290" data-photo="pay-peers" alt="مقارنة InsiderTrace بين PC-17 وبقية حواسيب الرواتب" loading="lazy" decoding="async" srcset="/img/ar-dark/640-pay-peers.webp 640w, /img/ar-dark/1088-pay-peers.webp 1088w, /img/ar-dark/pay-peers.webp 1980w" sizes="(max-width: 960px) 90vw, 51vw" src="/img/ar-dark/pay-peers.webp"></picture>
@@ -221,8 +249,8 @@
     <img width="1980" height="1290" data-photo="pay-model" alt="تُظهر المحاكاة مسارًا واحدًا إلى خدمة الرواتب قبل العزل وانقطاعه بعد العزل" loading="lazy" decoding="async" srcset="/img/ar-dark/640-pay-model.webp 640w, /img/ar-dark/1088-pay-model.webp 1088w, /img/ar-dark/pay-model.webp 1980w" sizes="(max-width: 960px) 90vw, 51vw" src="/img/ar-dark/pay-model.webp"></picture>
     <span><svg aria-hidden="true" class="ic i-expand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></span></button></div>
  <div class="brief-actions">
- <a class="btn" href="/console/?lang=ar&amp;case=payroll#start">جرّب التحقيق <svg aria-hidden="true" class="ic i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
- <a href="/ar/demo?tour=1#pay-film" class="z-text" >شاهد PC-17 · ١:١٢</a></div>
+ <a class="btn" href="/console/?lang=ar&amp;case=payroll#start">جرّب زيرو فريم · ١٥ دقيقة <svg aria-hidden="true" class="ic i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+ <a href="/ar/contact?interest=general#request" class="z-text" >اطلب تقييمًا <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
  </div>
  <details class="tour-evidence">
  <summary>عرض بيانات المقارنة وسجلّ الحالة <bdi>PAY-017</bdi><svg aria-hidden="true" class="ic i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg></summary>
@@ -248,18 +276,85 @@
  <nav class="pay-steps" aria-label="استكشف مراحل التحقيق في الرواتب">
  <a href="/ar/insidertrace" class="" ><bdi>09:27</bdi><span>قارن مع ٢٤ حاسوبًا</span></a> <a href="/ar/prooftwin" class="" ><bdi>09:27</bdi><span>ميّز الحقائق من الفرضيات</span></a> <a href="/ar/parallel-reality-lab" class="" ><bdi>09:42</bdi><span>حاكِ العزل</span></a> <a href="/ar/incident-review" class="" ><bdi>PAY-017</bdi><span>لماذا أجّل المحلّل العزل؟</span></a>
  </nav></div></details></section>
+    <section id="why-zeroframe" class="launch-start reasons" aria-labelledby="why-title">
+    <div>
+      <span class="kicker"><i></i>لماذا زيرو فريم؟</span>
+      <h2 id="why-title">قرارات تستند إلى أدلة.</h2>
+      <p>توقّع الخدمات التي قد تتعطّل. وبعد الحظر، تأكّد من توقّف الاتصال فعليًا.</p>
+      <a href="/ar/capabilities#directory" class="discover-all" >تصفّح المزايا الـ١٤٧ حسب الموضوع</a>
+    </div>
+    <div class="reason-links"><a href="/ar/sovereignty" class="" ><h3>احتفظ بالبيانات محليًا <svg aria-hidden="true" class="ic i-diagonal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></h3> <p>حلّل حركة الشبكة على خادمك حتى في المواقع المعزولة عن الإنترنت.</p></a>
+<a href="/ar/prooftwin" class="" ><h3>ميّز الحقائق من الافتراضات <svg aria-hidden="true" class="ic i-diagonal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></h3> <p>يعرض ProofTwin ما رصده المستشعر وما استنتجه المحلّل وما لا يزال يحتاج إلى دليل.</p></a>
+<a href="/ar/trust#samples" class="" ><h3>أتح للمدقّقين التحقّق بأنفسهم <svg aria-hidden="true" class="ic i-diagonal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></h3> <p>يستطيع المراجع التحقّق من حزمة أدلة موقّعة دون الاتصال بالإنترنت أو الدخول إلى منصتك.</p></a>
+<a href="/ar/why-zeroframe#handover" class="" ><h3>راجع الحالة نفسها بلغتين <svg aria-hidden="true" class="ic i-diagonal" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></h3> <p>يراجع المشغّل بالعربية والمحلّل بالإنجليزية الجهاز نفسه وتوقيت الحدث والقرار المتّخذ.</p></a></div>
+  </section>
+    <section id="case-review" class="inner wrap forecast">
+      <h2 class="response-title">قبل الحظر وبعده</h2>
+      <div id="response-previews" class="core-previews">
+    <div class="core-preview-bar">
+      <span class="kicker"><i></i>مثالان على الاستجابة</span>
+      <button class="motion circle" data-motion-toggle data-caption="الحركة" aria-label="إيقاف الحركة"><svg aria-hidden="true" class="ic i-pause" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M8 5v14M16 5v14"/></svg><svg aria-hidden="true" class="ic i-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg></button>
+    </div>
+    <div class="core-preview-pair"><a href="/ar/survival-engine" class="core-preview" >
+      <div class="core-preview-head">
+        <h3>هل سيوقف الحظر الفوترة؟</h3>
+        <svg aria-hidden="true" class="ic i-diagonal" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </div>
+      <div class="outcome-model" data-preview="survival-engine" data-step="0" dir="ltr" aria-hidden="true">
+        <img data-art="dark" src="/network/survival-engine-0-dark.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><img data-art="light" src="/network/survival-engine-0-light.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><canvas></canvas>
+      </div>
+      <p>في المحاكاة تتوقّف الفوترة عند عزل خادم الملفات، وتستمرّ عند حظر الخدمة المشبوهة وحدها.</p>
+      <strong>استكشف <bdi>Survival Engine</bdi></strong></a><a href="/ar/aftermath" class="core-preview" >
+      <div class="core-preview-head">
+        <h3>هل ما زال الحاسوب متصلًا؟</h3>
+        <svg aria-hidden="true" class="ic i-diagonal" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </div>
+      <div class="outcome-model" data-preview="aftermath" data-step="0" dir="ltr" aria-hidden="true">
+        <img data-art="dark" src="/network/aftermath-0-dark.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><img data-art="light" src="/network/aftermath-0-light.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><canvas></canvas>
+      </div>
+      <p>أبلغ جدار الحماية عن نجاح العزل. بعد خمس دقائق، رصد المستشعر اتصال الحاسوب بالخادم نفسه عبر مسار آخر.</p>
+      <strong>استكشف <bdi>Aftermath</bdi></strong></a>
+    </div>
+  </div>
+    </section>
+    <section id="sectors" class="launch-start sectors" aria-labelledby="sector-title">
+    <span class="kicker"><i></i>أمثلة من قطاعات مختلفة</span>
+    <div class="sector-heading"><h2 id="sector-title">ما الذي سيحقّق فيه فريقك؟</h2>
+      <a href="/ar/industries#story" class="plain-link" >أمثلة إضافية <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    <div class="sector-list"><a href="/ar/evidence#handover" class="" ><div class="sector-view"><img alt="" width="1248" height="832" loading="lazy" decoding="async" src="/img/sector-finance-600.webp" srcset="/img/sector-finance-600.webp 600w, /img/sector-finance-1248.webp 1248w" sizes="(max-width:640px) 35vw, (max-width:1000px) 44vw, 22vw"></div>
+        <h3>الخدمات المالية</h3> <p>اتصل حاسوب الفرع بخادم دفع جديد. احفظ الدليل لفريق مكافحة الاحتيال.</p> <span>احفظ الأدلة <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
+<a href="/ar/why-zeroframe#plant-review" class="" ><div class="sector-view"><img alt="" width="1248" height="832" loading="lazy" decoding="async" src="/img/sector-plant-600.webp" srcset="/img/sector-plant-600.webp 600w, /img/sector-plant-1248.webp 1248w" sizes="(max-width:640px) 35vw, (max-width:1000px) 44vw, 22vw"></div>
+        <h3>المنشآت الصناعية</h3> <p>طابق توقيت الاتصال مع أمر الصيانة دون تثبيت برنامج على وحدة التحكّم.</p> <span>راجع حادثة في مصنع <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
+<a href="/ar/sovereignty" class="" ><div class="sector-view"><img alt="" width="1248" height="832" loading="lazy" decoding="async" src="/img/sector-government-600.webp" srcset="/img/sector-government-600.webp 600w, /img/sector-government-1248.webp 1248w" sizes="(max-width:640px) 35vw, (max-width:1000px) 44vw, 22vw"></div>
+        <h3>الجهات الحكومية</h3> <p>احتفظ بالبيانات محليًا وأرسل للمراجع الخارجي الملف المصرّح به فقط.</p> <span>راجع ضوابط البيانات <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
+<a href="/ar/identity" class="" ><div class="sector-view"><img alt="" width="1248" height="832" loading="lazy" decoding="async" src="/img/sector-enterprise-600.webp" srcset="/img/sector-enterprise-600.webp 600w, /img/sector-enterprise-1248.webp 1248w" sizes="(max-width:640px) 35vw, (max-width:1000px) 44vw, 22vw"></div>
+        <h3>تقنية المعلومات بالمؤسسات</h3> <p>اتّصل جهاز مجهول بخادم ملفات. تتبّع اتصالاته الأخرى قبل التدخّل.</p> <span>تتبّع جهازًا <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a></div>
+  </section>
     <section class="launch-start" id="overview">
-    <div class="brief-pair"><div><span class="kicker"><i></i>مراقبة شبكات المكاتب والمصانع في الخليج</span>
-    <h2>هل يناسب زيرو فريم شبكتك؟</h2>
-    <p>ابدأ بمبدّل واحد في المكتب أو المصنع. اختر سؤالًا لتعرف ما يرصده المستشعر، والوقت اللازم لمراجعة التنبيهات، والبيانات التي تبقى داخل مؤسستك.</p>
-    <a href="/ar/capabilities#directory" class="discover-all" >تصفّح المزايا الـ١٤٧ حسب الموضوع</a></div><nav class="home-questions" aria-label="استكشف المزايا">
-    <a href="/ar/features#devices" class="" >ما الأجهزة المتصلة بشبكتي؟<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="/ar/features#threats" class="" >ما النشاط غير المعتاد؟<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="/ar/features#investigate" class="" >لماذا ظهر هذا التنبيه؟<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="/ar/features#respond" class="" >ماذا يحدث إذا حظرت الاتصال؟<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="/ar/features#proof" class="" >كيف أثبت ما حدث؟<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-  </nav></div>
+    <div class="brief-pair"><div><span class="kicker"><i></i>النشر والأدلة</span>
+    <h2>ابدأ بمبدّل شبكة واحد.</h2>
+    <p>صِل منفذًا متاحًا بخادم لينكس تديره مؤسستك. اضبط المبدّل لنسخ حركة خدمة مهمّة واحدة وتحقّق من أنّ المستشعر يرصد الاتصالات المتوقّعة. يمكن تشغيل المراقبة دون إنترنت.</p>
+    <a href="/ar/deployment" class="plain-link" >خطّط للنشر <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    <div class="site-checks"><details><summary>هل يتغيّر مسار حركة الشبكة؟ <svg aria-hidden="true" class="ic i-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
+      <p>يرسل المبدّل نسخة من الحركة التي تختارها إلى المستشعر. تسلك الاتصالات الأصلية مسارها المعتاد، ويقتصر الرصد على ما يصل في النسخة.</p><a href="/ar/technology#visibility" class="plain-link" >اختر نقطة رصد <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details>
+<details><summary>ماذا يستطيع المستشعر أن يرصد؟ <svg aria-hidden="true" class="ic i-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
+      <p>في الاتصالات المشفّرة يمكنك معرفة الطرفين والتوقيت. وقد تحتاج إلى سجلّات الدخول أو الخادم لتحديد المستخدم أو الملف المنقول.</p><a href="/ar/field-guide#coverage" class="plain-link" >راجع التغطية <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details>
+<details><summary>من يوافق على الحظر؟ <svg aria-hidden="true" class="ic i-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
+      <p>يراقب المستشعر نسخة من الحركة. بعد الموافقة، يُنفّذ إجراء الاستجابة عبر وسيلة ضبط مُعدّة مسبقًا مثل جدار الحماية. يحدّد فريقك الأنظمة المستثناة من التغيير.</p><a href="/ar/response#exercise" class="plain-link" >راجع آلية الموافقة <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details>
+<details><summary>هل نستطيع التحقّق من الأدلة دون اتصال؟ <svg aria-hidden="true" class="ic i-plus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12h14M12 5v14"/></svg></summary>
+      <p>نزّل عيّنة موقّعة وافحصها على جهاز منفصل. يؤكد التوقيع السليم أنّ الملف لم يتغيّر، ويقيّم المراجع ما تثبته الأدلة.</p><a href="/ar/trust#samples" class="plain-link" >تحقّق من عيّنة موقّعة <svg aria-hidden="true" class="ic i-diagonal" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details></div></div>
     <nav id="topics" class="story-trail" aria-label="استكشف حسب المهمة"><a href="/ar/technology" class="" ><div class="topic-film" role="img" aria-label="تتفرّع نسخة من حركة الشبكة إلى المستشعر بينما تواصل الإشارة الأصلية مسارها."><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/observe-dark.webp 540w, /network/900/observe-dark.webp 900w, /network/observe-dark.webp 1740w" src="/network/observe-dark.webp"><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/observe-light.webp 540w, /network/900/observe-light.webp 900w, /network/observe-light.webp 1740w" src="/network/observe-light.webp"><video data-theme-film="observe" muted playsinline loop preload="none" aria-hidden="true"></video></div><span>كيف تعمل المراقبة <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
 <a href="/ar/cases" class="" ><div class="topic-film" role="img" aria-label="تُحدّد الحلقة البرتقالية حدثًا واحدًا ضمن تسلسل نشاط الشبكة."><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/investigate-dark.webp 540w, /network/900/investigate-dark.webp 900w, /network/investigate-dark.webp 1740w" src="/network/investigate-dark.webp"><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/investigate-light.webp 540w, /network/900/investigate-light.webp 900w, /network/investigate-light.webp 1740w" src="/network/investigate-light.webp"><video data-theme-film="investigate" muted playsinline loop preload="none" aria-hidden="true"></video></div><span>استكشف خمس حالات <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
 <a href="/ar/field-guide#coverage" class="" ><div class="topic-film" role="img" aria-label="تتحرّك إشارات زرقاء وبرتقالية حول خزانة الخوادم."><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/operate-dark.webp 540w, /network/900/operate-dark.webp 900w, /network/operate-dark.webp 1740w" src="/network/operate-dark.webp"><img loading="lazy" decoding="async" alt="" width="1740" height="829" sizes="(max-width:900px) 90vw, 28vw" srcset="/network/540/operate-light.webp 540w, /network/900/operate-light.webp 900w, /network/operate-light.webp 1740w" src="/network/operate-light.webp"><video data-theme-film="operate" muted playsinline loop preload="none" aria-hidden="true"></video></div><span>أين أضع المستشعر؟ <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a></nav>
   </section>
-    <section class="zf-trailer" id="teaser" aria-labelledby="trailer-title">
+    <details class="more-recordings" id="film-library">
+      <summary><svg aria-hidden="true" class="ic i-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg> المزيد من الأفلام وتسجيلات المنصة <svg aria-hidden="true" class="ic i-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg></summary>
+      <div class="library-links">
+        <a href="/ar/demo?tour=1#pay-film" class="plain-link" >تحقيق الرواتب <bdi>1:12</bdi><svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="#teaser" data-open-teaser class="plain-link">التحقّق من العزل <bdi>0:18</bdi><svg aria-hidden="true" class="ic i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg></a>
+        <a href="#zf-film" class="plain-link">ما بعد التنبيه <bdi>0:48</bdi><svg aria-hidden="true" class="ic i-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 12l7 7 7-7M12 4v15"/></svg></a>
+      </div>
+      <section class="zf-trailer" id="teaser" aria-labelledby="trailer-title">
   <div class="zf-trailer-copy">
     <span class="kicker"><i></i>حالة أخرى · التحقّق من العزل</span>
     <h2 id="trailer-title">هل نجح العزل؟</h2>
@@ -287,43 +382,15 @@
   <noscript><a href="/recordings/preview-dark.mp4">إعلان زيرو فريم التشويقي</a></noscript>
  </div>
  </section>
-    <div id="zf-film"></div>
-    <div class="film-continue wrap"><a href="/ar/features/core" class="plain-link" >استكشف المزايا الأساسية</a></div>
-    <section id="case-review" class="inner wrap forecast"><div id="response-previews" class="core-previews">
-    <div class="core-preview-bar">
-      <span class="kicker"><i></i>قبل الحظر وبعده · مثالان توضيحيان</span>
-      <button class="motion circle" data-motion-toggle data-caption="الحركة" aria-label="إيقاف الحركة"><svg aria-hidden="true" class="ic i-pause" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M8 5v14M16 5v14"/></svg><svg aria-hidden="true" class="ic i-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M6.5 4.5v15l13-7.5Z"/></svg></button>
-    </div>
-    <div class="core-preview-pair"><a href="/ar/survival-engine" class="core-preview" >
-      <div class="core-preview-head">
-        <h3>هل سيوقف الحظر الفوترة؟</h3>
-        <svg aria-hidden="true" class="ic i-diagonal" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg>
-      </div>
-      <div class="outcome-model" data-preview="survival-engine" data-step="0" dir="ltr" aria-hidden="true">
-        <img data-art="dark" src="/network/survival-engine-0-dark.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><img data-art="light" src="/network/survival-engine-0-light.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><canvas></canvas>
-      </div>
-      <p>يعتمد ٤٠ حاسوبًا ونظام الفوترة على خادم ملفات واحد. في المحاكاة، تتوقّف الفوترة عند عزل الخادم وتستمرّ عند حظر الخدمة المشبوهة وحدها.</p>
-      <strong>استكشف <bdi>Survival Engine</bdi></strong></a><a href="/ar/aftermath" class="core-preview" >
-      <div class="core-preview-head">
-        <h3>هل ما زال الحاسوب متصلًا؟</h3>
-        <svg aria-hidden="true" class="ic i-diagonal" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg>
-      </div>
-      <div class="outcome-model" data-preview="aftermath" data-step="0" dir="ltr" aria-hidden="true">
-        <img data-art="dark" src="/network/aftermath-0-dark.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><img data-art="light" src="/network/aftermath-0-light.webp" width="1440" height="1152" decoding="async" loading="lazy" alt=""><canvas></canvas>
-      </div>
-      <p>أبلغ جدار الحماية عن عزل حاسوب. بعد خمس دقائق، رصد المستشعر اتصال الحاسوب بالخادم نفسه عبر مسار آخر. تتبّع نتائج التحقّق على مدى سبعة أيام.</p>
-      <strong>استكشف <bdi>Aftermath</bdi></strong></a>
-    </div>
-  </div></section>
+      <div id="zf-film"></div>
+    </details>
     <section class="launch-start close-study"><div class="brief-pair"><div>
       <span class="kicker"><i></i>تقييم ZeroFrame</span>
-      <h2>ابدأ التقييم بحادثة واحدة.</h2>
-      <p>قارن سجلات أدواتك الحالية بما رصده المستشعر. قِس الوقت اللازم لتفسير التنبيه وحدّد الأدلة التي يستطيع محلّل آخر التحقّق منها.</p>
+      <h2>قيّم حادثة واحدة على شبكتك.</h2>
+      <p>اختر خدمة واحدة وحادثة معروفة. قارن زيرو فريم بأدواتك الحالية من حيث التغطية ووقت تفسير التنبيه والأدلة التي يستطيع محلّل آخر التحقّق منها.</p>
       <div class="brief-actions"><a href="/ar/contact?interest=general#request" class="btn" >اطلب تقييماً<svg aria-hidden="true" class="ic i-diagonal" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="/ar/company" class="plain-link" >عن ZeroFrame</a></div></div>
-      <nav class="resource-list" aria-label="مواد التقييم"><a href="/ar/why-zeroframe#plant-review" class="" >راجع مثالًا لمراقبة شبكة مصنع <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="/ar/features" class="" >استكشف المزايا <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <nav class="resource-list" aria-label="مواد التقييم"><a href="/ar/features/core" class="" >استكشف المزايا الأساسية <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <a href="/ar/compare-tools" class="" >قارن بين EDR وSIEM وزيرو فريم <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="/ar/trust#samples" class="" >تحقّق من عيّنة موقّعة دون اتصال <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <a href="/ar/field-guide#review-time" class="" >قدّر وقت مراجعة التنبيهات <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <a href="/ar/deployment#pilot-record" class="" >خطّط لتقييم على وصلة واحدة <svg aria-hidden="true" class="ic i-diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav></div></section>
   </main><dialog id="screening" aria-label="تسجيل المنصة"><div>
