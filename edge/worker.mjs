@@ -51,7 +51,8 @@ export default {
       return redirect(url, url.href)
     }
 
-    if (servicePaths.has(pathname)) {
+    if (servicePaths.has(pathname) || pathname === '/metrics/visit' ||
+        pathname === '/insights' || pathname.startsWith('/insights/')) {
       return env.WEBSITE_SERVICE.fetch(request)
     }
     if (request.method !== 'GET' && request.method !== 'HEAD')

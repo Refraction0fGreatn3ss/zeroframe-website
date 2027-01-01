@@ -168,7 +168,9 @@ async function run(action, value = '') {
       mode: 'same-origin',
       redirect: 'error',
       referrerPolicy: 'same-origin',
-      headers: { 'Content-Type': 'application/json', 'X-ZeroFrame-Demo': '1' },
+      headers: { 'Content-Type': 'application/json', 'X-ZeroFrame-Demo': '1',
+        ...(!navigator.webdriver && !navigator.globalPrivacyControl && navigator.doNotTrack!=='1' && document.visibilityState==='visible'
+          ? {'X-ZeroFrame-Measure':'1'} : {}) },
       body: JSON.stringify({ lang, scenario: payroll ? "payroll" : "timing", version, action, value, query, compact: narrow }),
       signal: AbortSignal.timeout(15000),
     })
