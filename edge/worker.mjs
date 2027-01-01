@@ -8,6 +8,36 @@ function redirect(url, target) {
   return new Response(null, { status: 308, headers: redirectHeaders(url, target) })
 }
 
+// The static asset binding can ignore a Range request. A 200 for bytes=0-
+// makes the first play non-seekable in Chromium. Only these short, local
+// chapter cuts need this fallback. Preserve native partial responses.
+async function chapterVideo(request, assets) {
+  const asset = await assets.fetch(request)
+  if (asset.status !== 200 || asset.headers.has('Content-Encoding')) return asset
+  const headers = new Headers(asset.headers)
+  headers.set('Accept-Ranges', 'bytes')
+  const whole = () => new Response(asset.body, { headers })
+  if (request.method !== 'GET') return whole()
+  const range = /^bytes=(\d*)-(\d*)$/i.exec(request.headers.get('Range') || '')
+  if (!range || (!range[1] && !range[2])) return whole()
+  const validator = request.headers.get('If-Range')
+  if (validator && validator !== headers.get('ETag') && validator !== headers.get('Last-Modified')) return whole()
+  // Each of the 36 files is under 240 KiB. Other video assets stream as usual.
+  if (Number(headers.get('Content-Length')) > 1024 * 1024) return whole()
+  const bytes = new Uint8Array(await asset.arrayBuffer())
+  const size = bytes.byteLength
+  const first = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]))
+  const last = !range[1] || !range[2] ? size - 1 : Math.min(Number(range[2]), size - 1)
+  if (first >= size || last < first) {
+    headers.set('Content-Range', 'bytes */' + size)
+    headers.set('Content-Length', '0')
+    return new Response(null, { status: 416, headers })
+  }
+  headers.set('Content-Range', `bytes ${first}-${last}/${size}`)
+  headers.set('Content-Length', String(last - first + 1))
+  return new Response(bytes.subarray(first, last + 1), { status: 206, headers })
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url)
@@ -31,6 +61,8 @@ export default {
     if (destination) return redirect(url, destination)
     // Preserve deep links and queries without a second request for the directory.
     const document = !pathname.includes('.') || pathname.endsWith('/index.html')
+    if (/^\/recordings\/story\/[a-z-]+-(en|ar)-(dark|light)\.mp4$/.test(pathname))
+      return chapterVideo(request, env.ASSETS)
     if (!document) return env.ASSETS.fetch(request)
     const file = new URL(url)
     if (!pathname.endsWith('/index.html'))
