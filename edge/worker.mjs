@@ -9,9 +9,9 @@ function redirect(url, target) {
 }
 
 // The static asset binding can ignore a Range request. A 200 for bytes=0-
-// makes the first play non-seekable in Chromium. Only these short, local
-// chapter cuts need this fallback. Preserve native partial responses.
-async function chapterVideo(request, assets) {
+// makes the first play non-seekable in Chromium. Short hero loops and chapter cuts
+// use this fallback. Preserve native partial responses.
+async function shortVideo(request, assets) {
   const asset = await assets.fetch(request)
   if (asset.status !== 200 || asset.headers.has('Content-Encoding')) return asset
   const headers = new Headers(asset.headers)
@@ -22,7 +22,7 @@ async function chapterVideo(request, assets) {
   if (!range || (!range[1] && !range[2])) return whole()
   const validator = request.headers.get('If-Range')
   if (validator && validator !== headers.get('ETag') && validator !== headers.get('Last-Modified')) return whole()
-  // Each of the 36 files is under 240 KiB. Other video assets stream as usual.
+  // Only the explicitly listed clips use this bounded fallback. Other video assets stream as usual.
   if (Number(headers.get('Content-Length')) > 1024 * 1024) return whole()
   const bytes = new Uint8Array(await asset.arrayBuffer())
   const size = bytes.byteLength
@@ -61,8 +61,9 @@ export default {
     if (destination) return redirect(url, destination)
     // Preserve deep links and queries without a second request for the directory.
     const document = !pathname.includes('.') || pathname.endsWith('/index.html')
-    if (/^\/recordings\/story\/[a-z-]+-(en|ar)-(dark|light)\.mp4$/.test(pathname))
-      return chapterVideo(request, env.ASSETS)
+    if (/^\/recordings\/story\/[a-z-]+-(en|ar)-(dark|light)\.mp4$/.test(pathname) ||
+        /^\/cinema\/(office|chip|analyst)((-compact)?\.mp4|\.webm)$/.test(pathname))
+      return shortVideo(request, env.ASSETS)
     if (!document) return env.ASSETS.fetch(request)
     const file = new URL(url)
     if (!pathname.endsWith('/index.html'))
