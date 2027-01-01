@@ -118,11 +118,14 @@ function scopeNote(){
   const anchor = document.createElement('a')
   anchor.href = t('/pricing#flagship','/ar/pricing#flagship')
   anchor.textContent = t('See which edition covers your pilot','راجع الإصدار المناسب لتقييمك')
-  block.append(payroll ? t('Defend and Fabric include InsiderTrace. Fabric also includes ProofTwin and impact modelling. ', 'يشمل إصدارا Defend وFabric ميزة InsiderTrace. ويشمل Fabric أيضًا ميزة ProofTwin ونمذجة الأثر. ') : t('Your handover used sample records. ', 'استُخدمت بيانات توضيحية في تقريرك. '),anchor)
+  block.append(payroll ? t('Defend and Fabric include InsiderTrace. Fabric also includes ProofTwin and impact modelling. ', 'يشمل إصدارا Defend وFabric ميزة InsiderTrace. ويشمل Fabric أيضًا ميزة ProofTwin ونمذجة الأثر. ') : t('Your handover used sample records. ', 'استُخدمت بيانات توضيحية في تقريرك. '))
   const investor=document.createElement('a')
   investor.href=t('/investors','/ar/investors')
   investor.textContent=t('Investor centre','مركز المستثمرين')
-  block.append(' · ', investor)
+  const links=document.createElement('div')
+  links.className='scope-links'
+  links.append(anchor, investor)
+  block.append(links)
   return block
 }
 function tick() {
@@ -211,6 +214,30 @@ async function run(action, value = '') {
     if(openTimes?.size) for(const item of ws.querySelectorAll('.strip details')){
       if(openTimes.has(item.querySelector('summary')?.textContent))item.open=true
     }
+    // Keep the UTC timeline in chronological order. Reading the repeating
+    // interval shouldn't require opening eleven disclosures one by one.
+    const strip=ws.querySelector('.strip')
+    if(strip){
+      const entries=[...strip.querySelectorAll('details')]
+      const toggle=document.createElement('button')
+      toggle.type='button'
+      toggle.className='interval-toggle'
+      strip.id='flow-intervals'
+      toggle.setAttribute('aria-controls',strip.id)
+      const update=()=>{
+        const expanded=entries.every(item=>item.open)
+        toggle.setAttribute('aria-expanded',String(expanded))
+        toggle.textContent=expanded?t('Hide intervals','إخفاء الفواصل الزمنية'):t('Show all intervals','عرض كل الفواصل الزمنية')
+      }
+      toggle.onclick=()=>{
+        const open=entries.some(item=>!item.open)
+        for(const item of entries)item.open=open
+        update()
+      }
+      strip.addEventListener('toggle',update,true)
+      strip.before(toggle)
+      update()
+    }
     const office = ws.querySelector('.office')
     if (office) unmountOffice = connectOffice(office, playing)
     if (!payroll && tab==='alerts') {
@@ -279,7 +306,10 @@ async function run(action, value = '') {
         if(!next.matches('button'))next.tabIndex=-1
         next.focus({preventScroll:true})
         const continuation=ws.querySelector('.pay-next')
-        if ((continuation && continuation.offsetWidth) || (narrow && (editing || next.hasAttribute('data-download')))) {
+        if(narrow && continuation?.offsetWidth && next.matches('.detail')){
+          // Open the requested record directly beneath the step navigation.
+          next.scrollIntoView({block:'start',behavior:'instant'})
+        } else if ((continuation && continuation.offsetWidth) || (narrow && (editing || next.hasAttribute('data-download')))) {
           // Align each reviewed record with the step bar, even on the shortest screens.
           ws.querySelector('main').scrollIntoView({block:'start',behavior:'instant'})
         } else next.scrollIntoView({block:'nearest',behavior:'instant'})

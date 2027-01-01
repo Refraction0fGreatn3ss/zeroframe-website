@@ -920,37 +920,42 @@ main:has(.pay-ref) .detail {scroll-margin-block:78px 14px}
 .pay-list .pay-row bdi:nth-child(2){justify-self:end}
 @media(min-width:701px){.pay-list .pay-row bdi:nth-child(2){justify-self:start}}
 @media(max-width:760px){
- #workspace .pay-steps{position:sticky;top:var(--bar-height,57px);z-index:4;display:flex;align-self:start;gap:2px;padding:3px 6px;border-block-end:1px solid var(--line-2);overflow:visible}
- #workspace .pay-steps .tab{position:relative;flex:1 1 0;min-width:44px;min-height:44px;padding:0 2px;gap:4px;white-space:nowrap;border-radius:7px}
- #workspace .pay-steps .tab[aria-pressed=true]{box-shadow:none;flex:2.3 1 0}
- .pay-steps .step-id{display:inline-block;font:500 14px/1.4 var(--font-mono)}
- .pay-steps .tab[aria-pressed=false] span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
- .pay-steps .tab i{display:none}
- .pay-steps .tab.seen:not([aria-pressed=true]){color:var(--accent)}
- .pay-steps .tab.seen:not([aria-pressed=true]):after{content:'✓';font-size:12px}
- #workspace .pay-steps .tab[aria-pressed=true] span{font-size:12px;line-height:1.2}
- #workspace .pay-steps .tab[aria-pressed=true]:dir(rtl) span{font-size:14px}
- #workspace main:has(.pay-ref){min-height:calc(100svh - var(--bar-height,57px) - 46px)}
- #workspace main:has(.pay-ref),#workspace main:has(.pay-ref) .detail,#workspace:has(.pay-steps) :is(main,.coach) button{scroll-margin-block-start:calc(var(--bar-height,57px) + 54px)}
+ #workspace .pay-steps{
+   position:sticky;top:var(--bar-height,57px);z-index:4;display:grid;align-self:start;
+   grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;padding:3px 6px;
+   border-block-end:1px solid var(--line-2);min-width:0;max-width:100%;
+ }
+ #workspace .pay-steps .tab{
+   flex-direction:row;min-width:0;min-height:44px;padding:4px 2px;
+   gap:5px;white-space:normal;line-height:1.4;border-radius:5px;
+   font:550 clamp(.85rem,3.8vw,.98rem)/1.45 var(--font-ui)
+ }
+ #workspace .pay-steps .tab:lang(ar){font-size:clamp(.87rem,3.95vw,1rem)}
+ #workspace .pay-steps .tab[aria-pressed=true]{box-shadow:inset 0 -2px var(--accent)}
+ .pay-steps .step-id{display:inline-block;font:500 13px/1.35 var(--font-mono);color:var(--text-2)}
+ .pay-steps .tab i,.pay-steps .tab.seen .step-id{display:none}
+ .pay-steps .tab.seen:before{content:'✓';color:var(--accent);font-size:.85rem}
+ /* The current tab and case reference already identify the view and training data. */
+ #workspace main:has(.pay-ref) .view-title {
+   position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap
+ }
+ #workspace main:has(.pay-ref){min-height:calc(100svh - var(--bar-height,57px) - 96px)}
+ #workspace main:has(.pay-ref),#workspace main:has(.pay-ref) .detail,
+ #workspace:has(.pay-steps) :is(main,.coach) button{
+   scroll-margin-block-start:calc(var(--bar-height,57px) + 105px)
+ }
  #workspace .pay-row:dir(rtl) bdi:first-child{text-align:right}
  #workspace .pay-row:dir(rtl) bdi:nth-child(2){text-align:left}
 }
-@media(max-width:419px){
- #workspace .pay-steps .tab[aria-pressed=true]{flex-direction:column;gap:0}
- #workspace .pay-steps .tab[aria-pressed=true] .step-id{font-size:12px}
-}
-@media(min-width:681px) and (max-width:760px){
- #workspace .pay-steps .tab[aria-pressed=true]{flex:3.6 1 0}
-}
-
 @media(max-width:360px){
  #workspace main:has(.pay-ref){padding:12px}
  #workspace main:has(.pay-ref) .detail{padding:12px}
  #workspace main:has(.pay-ref) .choices{margin:12px 0}
  #workspace main:has(.pay-ref) .pay-refs{margin:12px 0}
- #workspace .pay-steps .tab[aria-pressed=true] span{font-size:11.5px}
 }
 
+.pilot-scope .scope-links{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.5rem;margin-block-start:.25rem}
+.pilot-scope .scope-links a{display:inline-flex;align-items:center;justify-content:flex-start;text-align:start;min-height:46px;padding-inline:0;max-width:100%;font-size:inherit;margin-inline:0}
 .pilot-scope{font-size:15px;line-height:1.65;padding:12px 0;max-width:65ch;overflow-wrap:anywhere}.pilot-scope a{color:inherit;text-decoration:underline;text-underline-offset:4px}
 
 #brand:not([data-locale]) { visibility:hidden }
@@ -1076,7 +1081,7 @@ main:has(.pay-ref) .detail {scroll-margin-block:78px 14px}
 .office [data-event]{overflow-wrap:anywhere}
 .office-map .server{color:var(--chip)}
 .office-readout [data-first],.office-readout [data-usual]{min-height:124px}
-@media(max-width:760px){.office{scroll-margin-block-start:calc(var(--bar-height,60px) + 51px)}}
+@media(max-width:760px){.office{scroll-margin-block-start:calc(var(--bar-height,60px) + 105px)}}
 
 /* Keep the chosen record and its supporting numbers together below the timer. */
 #workspace:not(:has(.pay-steps)) :is(main,main .detail,tr[data-row-key]) {
@@ -1133,4 +1138,67 @@ main:has(.pay-ref) .detail {scroll-margin-block:78px 14px}
  #workspace .quick-severity ~ .al-card{clear:both}
  #workspace:has(.quick-severity) .coach{padding:6px 12px}
  #workspace:has(.quick-severity) .coach h2{margin-block:3px}
+}
+#workspace .interval-toggle{
+  display:inline-flex;align-items:center;color:var(--accent);min-height:44px;
+  font:550 1rem/1.45 var(--font-ui);padding:6px 0;margin-bottom:8px;
+  background:transparent;text-decoration:underline;text-underline-offset:.24em;
+}
+#workspace .interval-toggle:hover{color:var(--text)}
+#workspace .strip details{align-self:start}
+#workspace .strip details[open] bdi {font-size:1rem}
+#workspace .strip summary {padding-block:10px}
+#workspace .pay-log dd {line-height:1.6}
+#workspace .pay-refs dt,#workspace .metrics dt {color:var(--text-2)}
+@media (max-width:760px) {
+  #workspace .pay-steps .tab:focus-visible{outline-offset:-3px}
+  #workspace .pay-ref {font-size:.91rem;line-height:1.55}
+  #workspace .pay-refs {
+    display:block;overflow:visible;background:transparent;border:0;
+    border-radius:0;margin:1rem 0;border-block:1px solid var(--line-2)
+  }
+  #workspace .pay-refs>div{
+    display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);
+    gap:.75rem;align-items:baseline;background:transparent;
+    padding:12px 0;font-variant-numeric:tabular-nums
+  }
+  #workspace .pay-refs>div+div{border-top:1px solid var(--line-2)}
+  #workspace .pay-refs dt{font-size:.94rem;line-height:1.5;margin:0;overflow-wrap:anywhere}
+  #workspace .pay-refs dd{font-size:1rem;line-height:1.55;text-align:end;margin:0}
+  #workspace :is(.pay-refs,.pay-log,.metrics) bdi{font:inherit}
+  #workspace .pay-log {background:none;border:0;border-radius:0;margin-block:14px}
+  #workspace .pay-log>div{padding:12px 0;gap:12px;grid-template-columns:3.35rem minmax(0,1fr);align-items:baseline}
+  #workspace .pay-log dt{font-size:.96rem;color:var(--accent);direction:ltr;unicode-bidi:isolate}
+  #workspace .pay-log dd{font-size:1rem;line-height:1.58;margin:0}
+  #workspace .pay-log dd:lang(ar),#workspace .pay-refs dd:lang(ar){font-size:1.06rem}
+  #workspace .pay-list .pay-row{gap:8px 14px}
+  #workspace .pay-list .pay-row :is(bdi,span){font-size:.97rem}
+  #workspace main .detail p:lang(ar){font-size:1.06rem;line-height:1.75}
+  #workspace .pay-next button, #workspace .detail .primary {font-size:1rem;min-height:46px}
+  #workspace .metrics dt{font-size:.91rem}
+  #workspace .strip {grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  #workspace .strip summary {font-size:.97rem;white-space:nowrap}
+  #workspace .strip details {padding-inline:10px;border:1px solid var(--line-2)}
+  #workspace .strip bdi {text-align:center}
+  #workspace .metrics dd,#workspace .metrics dd bdi {font-size:1.16rem;line-height:1.5}
+  #workspace .pay-inbox .pay-row strong{min-height:44px;display:grid;place-items:center}
+  #workspace .office-list button {min-height:48px;line-height:1.55}
+}
+@media (max-width:360px) {
+  #workspace .strip details {padding-inline:6px}
+  #workspace .strip summary {font-size:.89rem}
+  #workspace .pay-refs>div {grid-template-columns:1fr;gap:.15rem}
+  #workspace .pay-refs dd {text-align:start}
+}
+
+@media(max-width:370px) {
+ #workspace .pay-steps .tab{gap:3px}
+ #workspace .pay-steps .step-id{display:none}
+}
+@media(max-width:760px) and (max-height:600px) {
+ #workspace .pay-steps {position:static}
+ #workspace main:has(.pay-ref),#workspace main:has(.pay-ref) .detail,
+ #workspace:has(.pay-steps) :is(main,.coach) button,.office{
+   scroll-margin-block-start:calc(var(--bar-height,57px) + 10px)
+ }
 }
