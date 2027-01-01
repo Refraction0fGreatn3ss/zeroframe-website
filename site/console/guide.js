@@ -191,8 +191,13 @@ async function run(action, value = '') {
     delete ws.dataset.closed
     active = true
     version = data.version
-    const draft = action === 'resume' && tab === data.tab
-      ? ws.querySelector('input[type=search]')?.value : undefined
+    const sameTab = action === 'resume' && tab === data.tab
+    const draft = sameTab ? ws.querySelector('input[type=search]')?.value : undefined
+    // The repeated-connection chart uses UTC labels in both languages.
+    // Restore only matching expanded samples, never unrelated case details.
+    const openTimes = sameTab && !payroll && tab === 'traffic'
+      ? new Set([...ws.querySelectorAll('.strip details[open] summary')].map(n=>n.textContent))
+      : null
     tab = data.tab
     if(action==='start')performance.mark('zeroframe:demo-start')
     if(data.download && !note && action!=='resume')performance.mark('zeroframe:decision-saved')
@@ -203,6 +208,9 @@ async function run(action, value = '') {
     const playing = action === 'resume' && !!ws.querySelector('.office.playing')
     unmountOffice()
     ws.innerHTML = data.html
+    if(openTimes?.size) for(const item of ws.querySelectorAll('.strip details')){
+      if(openTimes.has(item.querySelector('summary')?.textContent))item.open=true
+    }
     const office = ws.querySelector('.office')
     if (office) unmountOffice = connectOffice(office, playing)
     if (!payroll && tab==='alerts') {
@@ -229,8 +237,15 @@ async function run(action, value = '') {
         const menu = document.createElement('details')
         menu.className='sorting-options'
         const label = document.createElement('summary')
-        const selected=sorting.querySelector('.al-sortbtn[aria-pressed="true"], .al-sortbtn[aria-sort]')
-        label.textContent=t('Sort alerts','ترتيب التنبيهات')+(selected?' · '+selected.textContent:'')
+        const selected=sorting.querySelector('.al-sortbtn[data-sorted], .al-sortbtn[aria-pressed="true"], .al-sortbtn[aria-sort="ascending"], .al-sortbtn[aria-sort="descending"]')
+        const sortTitle=t('Sort alerts','ترتيب التنبيهات')
+        label.textContent=sortTitle
+        if(selected){
+          const order=selected.dataset.sorted||selected.getAttribute('aria-sort')||''
+          const arrow=order.startsWith('asc')?' ↑':order.startsWith('desc')?' ↓':''
+          label.textContent=selected.textContent.trim()+arrow
+          label.setAttribute('aria-label',sortTitle+' · '+(selected.getAttribute('aria-label')||label.textContent))
+        }
         sorting.before(menu)
         menu.append(label,sorting)
       }

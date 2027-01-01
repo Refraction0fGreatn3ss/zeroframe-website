@@ -1123,7 +1123,10 @@ main:has(.pay-ref) .detail {scroll-margin-block:78px 14px}
   background:var(--surface-panel);border:1px solid var(--edge);border-radius:6px;
   width:52%;max-width:190px;padding-inline:6px;height:44px;margin-block-end:7px
  }
- #workspace main:has(.quick-severity) .sorting-options summary {min-height:44px;text-align:end}
+ /* Keep the summary's full hit box beside the severity select. The expanded list spans both. */
+ #workspace main:has(.quick-severity) .sorting-options summary {
+  margin-inline-start:min(calc(52% + 6px),196px);min-height:44px;text-align:end
+ }
  #workspace main:has(.quick-severity) .sorting-options{border:none}
  #workspace main:has(.quick-severity) .sorting-options .al-cardsort{clear:both}
  #workspace main:has(.quick-severity) :is(.detail,.blank){clear:both}
