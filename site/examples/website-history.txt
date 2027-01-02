@@ -1,0 +1,10 @@
+ZeroFrame website changes   /   سجلّ تغييرات موقع زيرو فريم
+
+2027-01-02  51a2d22
+https://github.com/Refraction0fGreatn3ss/zeroframe-website/commit/51a2d22cb2977cf2d15fe603d195369a2ff78714
+
+2027-01-01  1178565
+https://github.com/Refraction0fGreatn3ss/zeroframe-website/commit/1178565653dbca5c2e9306a06e276e87974d768b
+
+2027-01-01  1f6494b
+https://github.com/Refraction0fGreatn3ss/zeroframe-website/commit/1f6494b02e5f103946db9c07d58bd3f8e05ad2c3

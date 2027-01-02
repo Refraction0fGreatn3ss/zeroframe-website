@@ -228,6 +228,12 @@
  <url><loc>https://zeroframe.network/ar/contact</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/contact"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/contact"/></url>
+ <url><loc>https://zeroframe.network/verify</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/verify"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/verify"/></url>
+ <url><loc>https://zeroframe.network/ar/verify</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/verify"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/verify"/></url>
  <url><loc>https://zeroframe.network/deployment</loc>
   <xhtml:link rel="alternate" hreflang="en" href="https://zeroframe.network/deployment"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://zeroframe.network/ar/deployment"/></url>
